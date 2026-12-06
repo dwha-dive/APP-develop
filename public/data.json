@@ -1,7 +1,7 @@
 {
   "updated_at": {
-    "kr_session": "2026-12-05T11:51:13+09:00",
-    "us_session": "2026-12-05T11:51:13+09:00"
+    "kr_session": "2026-12-06T11:13:30+09:00",
+    "us_session": "2026-12-06T11:13:30+09:00"
   },
   "market_status": {
     "us": "afterhours",
@@ -17,11 +17,11 @@
       "change_pct": -2.37
     },
     "usd_krw": {
-      "value": 1316.39,
-      "change_pct": -0.69
+      "value": 1322.7,
+      "change_pct": 0.48
     },
     "bitcoin": {
-      "value": 43672.65,
+      "value": 43704.8,
       "change_pct": 0.0
     },
     "kospi": {
@@ -1589,7 +1589,7 @@
   "economic_calendar": {
     "yesterday": [
       {
-        "event_id": "2026-12-05-placeholder",
+        "event_id": "2026-12-06-placeholder",
         "time_kst": "--:--",
         "country": "US",
         "flag": "🇺🇸",
@@ -1603,7 +1603,7 @@
     ],
     "today": [
       {
-        "event_id": "2026-12-05-placeholder",
+        "event_id": "2026-12-06-placeholder",
         "time_kst": "--:--",
         "country": "US",
         "flag": "🇺🇸",
