@@ -1,7 +1,7 @@
 {
   "updated_at": {
-    "kr_session": "2026-12-10T18:22:28+09:00",
-    "us_session": "2026-12-10T18:22:28+09:00"
+    "kr_session": "2026-12-11T19:51:26+09:00",
+    "us_session": "2026-12-11T19:51:26+09:00"
   },
   "market_status": {
     "us": "afterhours",
@@ -9,28 +9,28 @@
   },
   "header_tickers": {
     "sp500": {
-      "value": 7258.07,
-      "change_pct": 0.01
+      "value": 7046.57,
+      "change_pct": -2.91
     },
     "nasdaq": {
-      "value": 24063.38,
-      "change_pct": 0.16
+      "value": 23334.34,
+      "change_pct": -3.03
     },
     "usd_krw": {
-      "value": 1321.05,
-      "change_pct": 0.29
+      "value": 1323.38,
+      "change_pct": 0.48
     },
     "bitcoin": {
-      "value": 47740.51,
-      "change_pct": -5.31
+      "value": 46871.52,
+      "change_pct": -0.01
     },
     "kospi": {
-      "value": 5351.09,
-      "change_pct": 1.71
+      "value": 5064.32,
+      "change_pct": -5.36
     },
     "kosdaq": {
-      "value": 733.78,
-      "change_pct": 1.26
+      "value": 707.88,
+      "change_pct": -3.53
     }
   },
   "temperature": {
@@ -347,241 +347,241 @@
         "ticker": "AAPL",
         "name": "Apple",
         "sector": "기술",
-        "price": 352.27,
-        "change_pct": -0.5,
-        "market_cap": 5119251593484
+        "price": 341.43,
+        "change_pct": -3.08,
+        "market_cap": 4961722793823
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft",
         "sector": "기술",
-        "price": 457.89,
-        "change_pct": -3.98,
-        "market_cap": 3400380332197
+        "price": 441.6,
+        "change_pct": -3.56,
+        "market_cap": 3279407559489
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA",
         "sector": "기술",
-        "price": 132.82,
-        "change_pct": 2.28,
-        "market_cap": 3207204716857
+        "price": 125.57,
+        "change_pct": -5.46,
+        "market_cap": 3032138782630
       },
       {
         "ticker": "AMZN",
         "name": "Amazon",
         "sector": "경기소비재",
-        "price": 257.55,
-        "change_pct": -0.72,
-        "market_cap": 2784923638713
+        "price": 249.89,
+        "change_pct": -2.97,
+        "market_cap": 2702095124686
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
         "sector": "통신서비스",
-        "price": 282.54,
-        "change_pct": -0.71,
-        "market_cap": 3473546865051
+        "price": 271.98,
+        "change_pct": -3.74,
+        "market_cap": 3343722255065
       },
       {
         "ticker": "META",
         "name": "Meta",
         "sector": "통신서비스",
-        "price": 651.17,
-        "change_pct": -1.43,
-        "market_cap": 1664547573030
+        "price": 649.34,
+        "change_pct": -0.28,
+        "market_cap": 1659869763872
       },
       {
         "ticker": "TSLA",
         "name": "Tesla",
         "sector": "경기소비재",
-        "price": 349.02,
-        "change_pct": -4.3,
-        "market_cap": 1379591534886
+        "price": 347.87,
+        "change_pct": -0.33,
+        "market_cap": 1375045887374
       },
       {
         "ticker": "JPM",
         "name": "JPMorgan",
         "sector": "금융",
-        "price": 312.69,
-        "change_pct": 0.37,
-        "market_cap": 830382543852
+        "price": 303.18,
+        "change_pct": -3.04,
+        "market_cap": 805127671488
       },
       {
         "ticker": "V",
         "name": "Visa",
         "sector": "금융",
-        "price": 439.72,
-        "change_pct": 0.51,
-        "market_cap": 820429601143
+        "price": 430.51,
+        "change_pct": -2.09,
+        "market_cap": 802599463353
       },
       {
         "ticker": "UNH",
         "name": "UnitedHealth",
         "sector": "헬스케어",
-        "price": 359.68,
-        "change_pct": -0.53,
-        "market_cap": 322281406161
+        "price": 346.02,
+        "change_pct": -3.8,
+        "market_cap": 310041734014
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom",
         "sector": "기술",
-        "price": 316.37,
-        "change_pct": 1.39,
-        "market_cap": 1510233257081
+        "price": 322.66,
+        "change_pct": 1.99,
+        "market_cap": 1540259429722
       },
       {
         "ticker": "XOM",
         "name": "ExxonMobil",
         "sector": "에너지",
-        "price": 163.31,
-        "change_pct": 0.35,
-        "market_cap": 666177807370
+        "price": 161.01,
+        "change_pct": -1.41,
+        "market_cap": 656795583300
       },
       {
         "ticker": "LLY",
         "name": "Eli Lilly",
         "sector": "헬스케어",
-        "price": 1407.69,
-        "change_pct": -1.15,
-        "market_cap": 1253892820496
+        "price": 1369.98,
+        "change_pct": -2.68,
+        "market_cap": 1220302860172
       },
       {
         "ticker": "MA",
         "name": "Mastercard",
         "sector": "금융",
-        "price": 676.7,
-        "change_pct": -0.11,
-        "market_cap": 589524886978
+        "price": 663.34,
+        "change_pct": -1.97,
+        "market_cap": 577885986856
       },
       {
         "ticker": "HD",
         "name": "Home Depot",
         "sector": "경기소비재",
-        "price": 350.62,
-        "change_pct": 0.63,
-        "market_cap": 349866949970
+        "price": 345.15,
+        "change_pct": -1.56,
+        "market_cap": 344408696961
       },
       {
         "ticker": "COST",
         "name": "Costco",
         "sector": "필수소비재",
-        "price": 1081.25,
-        "change_pct": -0.42,
-        "market_cap": 479133608606
+        "price": 1066.32,
+        "change_pct": -1.38,
+        "market_cap": 472517663624
       },
       {
         "ticker": "NFLX",
         "name": "Netflix",
         "sector": "통신서비스",
-        "price": 59.94,
-        "change_pct": 0.81,
-        "market_cap": 246133168986
+        "price": 59.99,
+        "change_pct": 0.08,
+        "market_cap": 246338497813
       },
       {
         "ticker": "AMD",
         "name": "AMD",
         "sector": "기술",
-        "price": 437.85,
-        "change_pct": 4.51,
-        "market_cap": 724670471239
+        "price": 407.45,
+        "change_pct": -6.94,
+        "market_cap": 674356487922
       },
       {
         "ticker": "ORCL",
         "name": "Oracle",
         "sector": "기술",
-        "price": 99.35,
-        "change_pct": 2.23,
-        "market_cap": 309744289612
+        "price": 96.76,
+        "change_pct": -2.61,
+        "market_cap": 301669437191
       },
       {
         "ticker": "ADBE",
         "name": "Adobe",
         "sector": "기술",
-        "price": 208.1,
-        "change_pct": -5.66,
-        "market_cap": 80992522375
+        "price": 204.02,
+        "change_pct": -1.96,
+        "market_cap": 79404585662
       },
       {
         "ticker": "CRM",
         "name": "Salesforce",
         "sector": "기술",
-        "price": 174.77,
-        "change_pct": -4.7,
-        "market_cap": 139116923400
+        "price": 169.42,
+        "change_pct": -3.06,
+        "market_cap": 134858318542
       },
       {
         "ticker": "ACN",
         "name": "Accenture",
         "sector": "기술",
-        "price": 243.7,
-        "change_pct": -3.27,
-        "market_cap": 143962720854
+        "price": 240.05,
+        "change_pct": -1.5,
+        "market_cap": 141806532676
       },
       {
         "ticker": "MCD",
         "name": "McDonald's",
         "sector": "경기소비재",
-        "price": 282.3,
-        "change_pct": -0.37,
-        "market_cap": 199243024615
+        "price": 283.32,
+        "change_pct": 0.36,
+        "market_cap": 199962938839
       },
       {
         "ticker": "NKE",
         "name": "Nike",
         "sector": "경기소비재",
-        "price": 35.25,
-        "change_pct": 2.53,
-        "market_cap": 52357136222
+        "price": 34.09,
+        "change_pct": -3.29,
+        "market_cap": 50634178207
       },
       {
         "ticker": "TMO",
         "name": "Thermo Fisher",
         "sector": "헬스케어",
-        "price": 696.4,
-        "change_pct": -2.49,
-        "market_cap": 258027259520
+        "price": 673.88,
+        "change_pct": -3.23,
+        "market_cap": 249683234936
       },
       {
         "ticker": "ABT",
         "name": "Abbott",
         "sector": "헬스케어",
-        "price": 105.08,
-        "change_pct": -2.41,
-        "market_cap": 181992426604
+        "price": 103.18,
+        "change_pct": -1.81,
+        "market_cap": 178701734919
       },
       {
         "ticker": "DHR",
         "name": "Danaher",
         "sector": "헬스케어",
-        "price": 230.65,
-        "change_pct": -2.11,
-        "market_cap": 162269378185
+        "price": 222.15,
+        "change_pct": -3.69,
+        "market_cap": 156289366258
       },
       {
         "ticker": "NEE",
         "name": "NextEra",
         "sector": "유틸리티",
-        "price": 84.91,
-        "change_pct": -0.56,
-        "market_cap": 178082264301
+        "price": 82.43,
+        "change_pct": -2.92,
+        "market_cap": 172880938259
       },
       {
         "ticker": "AMAT",
         "name": "Applied Materials",
         "sector": "기술",
-        "price": 325.98,
-        "change_pct": 3.03,
-        "market_cap": 258696903187
+        "price": 296.9,
+        "change_pct": -8.92,
+        "market_cap": 235619075982
       },
       {
         "ticker": "PANW",
         "name": "Palo Alto",
         "sector": "기술",
-        "price": 455.87,
-        "change_pct": -3.23,
-        "market_cap": 374269265991
+        "price": 439.12,
+        "change_pct": -3.67,
+        "market_cap": 360517515991
       }
     ],
     "nasdaq100": [
@@ -589,161 +589,161 @@
         "ticker": "AAPL",
         "name": "Apple",
         "sector": "기술",
-        "price": 352.27,
-        "change_pct": -0.5,
-        "market_cap": 5119251593484
+        "price": 341.43,
+        "change_pct": -3.08,
+        "market_cap": 4961722793823
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft",
         "sector": "기술",
-        "price": 457.89,
-        "change_pct": -3.98,
-        "market_cap": 3400380332197
+        "price": 441.6,
+        "change_pct": -3.56,
+        "market_cap": 3279407559489
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA",
         "sector": "기술",
-        "price": 132.82,
-        "change_pct": 2.28,
-        "market_cap": 3207204716857
+        "price": 125.57,
+        "change_pct": -5.46,
+        "market_cap": 3032138782630
       },
       {
         "ticker": "AMZN",
         "name": "Amazon",
         "sector": "경기소비재",
-        "price": 257.55,
-        "change_pct": -0.72,
-        "market_cap": 2784923638713
+        "price": 249.89,
+        "change_pct": -2.97,
+        "market_cap": 2702095124686
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
         "sector": "통신서비스",
-        "price": 282.54,
-        "change_pct": -0.71,
-        "market_cap": 3473546865051
+        "price": 271.98,
+        "change_pct": -3.74,
+        "market_cap": 3343722255065
       },
       {
         "ticker": "META",
         "name": "Meta",
         "sector": "통신서비스",
-        "price": 651.17,
-        "change_pct": -1.43,
-        "market_cap": 1664547573030
+        "price": 649.34,
+        "change_pct": -0.28,
+        "market_cap": 1659869763872
       },
       {
         "ticker": "TSLA",
         "name": "Tesla",
         "sector": "경기소비재",
-        "price": 349.02,
-        "change_pct": -4.3,
-        "market_cap": 1379591534886
+        "price": 347.87,
+        "change_pct": -0.33,
+        "market_cap": 1375045887374
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom",
         "sector": "기술",
-        "price": 316.37,
-        "change_pct": 1.39,
-        "market_cap": 1510233257081
+        "price": 322.66,
+        "change_pct": 1.99,
+        "market_cap": 1540259429722
       },
       {
         "ticker": "NFLX",
         "name": "Netflix",
         "sector": "통신서비스",
-        "price": 59.94,
-        "change_pct": 0.81,
-        "market_cap": 246133168986
+        "price": 59.99,
+        "change_pct": 0.08,
+        "market_cap": 246338497813
       },
       {
         "ticker": "AMD",
         "name": "AMD",
         "sector": "기술",
-        "price": 437.85,
-        "change_pct": 4.51,
-        "market_cap": 724670471239
+        "price": 407.45,
+        "change_pct": -6.94,
+        "market_cap": 674356487922
       },
       {
         "ticker": "ADBE",
         "name": "Adobe",
         "sector": "기술",
-        "price": 208.1,
-        "change_pct": -5.66,
-        "market_cap": 80992522375
+        "price": 204.02,
+        "change_pct": -1.96,
+        "market_cap": 79404585662
       },
       {
         "ticker": "QCOM",
         "name": "Qualcomm",
         "sector": "기술",
-        "price": 160.97,
-        "change_pct": 2.72,
-        "market_cap": 172237901306
+        "price": 151.96,
+        "change_pct": -5.6,
+        "market_cap": 162597207183
       },
       {
         "ticker": "INTU",
         "name": "Intuit",
         "sector": "기술",
-        "price": 284.44,
-        "change_pct": 0.51,
-        "market_cap": 74941224832
+        "price": 279.31,
+        "change_pct": -1.8,
+        "market_cap": 73589625739
       },
       {
         "ticker": "CSCO",
         "name": "Cisco",
         "sector": "기술",
-        "price": 120.57,
-        "change_pct": 3.04,
-        "market_cap": 475340976341
+        "price": 116.08,
+        "change_pct": -3.72,
+        "market_cap": 457639392417
       },
       {
         "ticker": "PANW",
         "name": "Palo Alto",
         "sector": "기술",
-        "price": 455.87,
-        "change_pct": -3.23,
-        "market_cap": 374269265991
+        "price": 439.12,
+        "change_pct": -3.67,
+        "market_cap": 360517515991
       },
       {
         "ticker": "REGN",
         "name": "Regeneron",
         "sector": "헬스케어",
-        "price": 1052.01,
-        "change_pct": -0.8,
-        "market_cap": 108828183156
+        "price": 1035.6,
+        "change_pct": -1.56,
+        "market_cap": 107130600254
       },
       {
         "ticker": "GILD",
         "name": "Gilead",
         "sector": "헬스케어",
-        "price": 171.57,
-        "change_pct": -0.09,
-        "market_cap": 212804905088
+        "price": 169.39,
+        "change_pct": -1.27,
+        "market_cap": 210100957068
       },
       {
         "ticker": "VRTX",
         "name": "Vertex",
         "sector": "헬스케어",
-        "price": 541.07,
-        "change_pct": 0.2,
-        "market_cap": 137181631128
+        "price": 524.58,
+        "change_pct": -3.05,
+        "market_cap": 133000797359
       },
       {
         "ticker": "ISRG",
         "name": "Intuitive Surgical",
         "sector": "헬스케어",
-        "price": 412.63,
-        "change_pct": -2.49,
-        "market_cap": 143035599050
+        "price": 395.64,
+        "change_pct": -4.12,
+        "market_cap": 137146125667
       },
       {
         "ticker": "MDLZ",
         "name": "Mondelez",
         "sector": "필수소비재",
-        "price": 66.5,
-        "change_pct": -0.76,
-        "market_cap": 84178252203
+        "price": 65.34,
+        "change_pct": -1.74,
+        "market_cap": 82709875048
       }
     ],
     "dow30": [
@@ -751,161 +751,161 @@
         "ticker": "AAPL",
         "name": "Apple",
         "sector": "기술",
-        "price": 352.27,
-        "change_pct": -0.5,
-        "market_cap": 5119251593484
+        "price": 341.43,
+        "change_pct": -3.08,
+        "market_cap": 4961722793823
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft",
         "sector": "기술",
-        "price": 457.89,
-        "change_pct": -3.98,
-        "market_cap": 3400380332197
+        "price": 441.6,
+        "change_pct": -3.56,
+        "market_cap": 3279407559489
       },
       {
         "ticker": "JPM",
         "name": "JPMorgan",
         "sector": "금융",
-        "price": 312.69,
-        "change_pct": 0.37,
-        "market_cap": 830382543852
+        "price": 303.18,
+        "change_pct": -3.04,
+        "market_cap": 805127671488
       },
       {
         "ticker": "V",
         "name": "Visa",
         "sector": "금융",
-        "price": 439.72,
-        "change_pct": 0.51,
-        "market_cap": 820429601143
+        "price": 430.51,
+        "change_pct": -2.09,
+        "market_cap": 802599463353
       },
       {
         "ticker": "HD",
         "name": "Home Depot",
         "sector": "경기소비재",
-        "price": 350.62,
-        "change_pct": 0.63,
-        "market_cap": 349866949970
+        "price": 345.15,
+        "change_pct": -1.56,
+        "market_cap": 344408696961
       },
       {
         "ticker": "GS",
         "name": "Goldman Sachs",
         "sector": "금융",
-        "price": 816.21,
-        "change_pct": 1.24,
-        "market_cap": 235423197328
+        "price": 790.64,
+        "change_pct": -3.13,
+        "market_cap": 228047922928
       },
       {
         "ticker": "CAT",
         "name": "Caterpillar",
         "sector": "산업재",
-        "price": 574.87,
-        "change_pct": 2.04,
-        "market_cap": 263057160573
+        "price": 530.2,
+        "change_pct": -7.77,
+        "market_cap": 242616436640
       },
       {
         "ticker": "BA",
         "name": "Boeing",
         "sector": "산업재",
-        "price": 162.4,
-        "change_pct": -0.93,
-        "market_cap": 128693865419
+        "price": 158.04,
+        "change_pct": -2.68,
+        "market_cap": 125238783197
       },
       {
         "ticker": "MCD",
         "name": "McDonald's",
         "sector": "경기소비재",
-        "price": 282.3,
-        "change_pct": -0.37,
-        "market_cap": 199243024615
+        "price": 283.32,
+        "change_pct": 0.36,
+        "market_cap": 199962938839
       },
       {
         "ticker": "WMT",
         "name": "Walmart",
         "sector": "필수소비재",
-        "price": 126.22,
-        "change_pct": -0.07,
-        "market_cap": 999469280191
+        "price": 124.62,
+        "change_pct": -1.27,
+        "market_cap": 986799740437
       },
       {
         "ticker": "UNH",
         "name": "UnitedHealth",
         "sector": "헬스케어",
-        "price": 359.68,
-        "change_pct": -0.53,
-        "market_cap": 322281406161
+        "price": 346.02,
+        "change_pct": -3.8,
+        "market_cap": 310041734014
       },
       {
         "ticker": "JNJ",
         "name": "J&J",
         "sector": "헬스케어",
-        "price": 266.58,
-        "change_pct": -0.47,
-        "market_cap": 641740738385
+        "price": 257.19,
+        "change_pct": -3.52,
+        "market_cap": 619136133189
       },
       {
         "ticker": "PG",
         "name": "P&G",
         "sector": "필수소비재",
-        "price": 176.53,
-        "change_pct": -0.31,
-        "market_cap": 409158255404
+        "price": 173.73,
+        "change_pct": -1.59,
+        "market_cap": 402668455530
       },
       {
         "ticker": "CVX",
         "name": "Chevron",
         "sector": "에너지",
-        "price": 212.37,
-        "change_pct": -0.04,
-        "market_cap": 414387735768
+        "price": 210.08,
+        "change_pct": -1.08,
+        "market_cap": 409919377927
       },
       {
         "ticker": "AMGN",
         "name": "Amgen",
         "sector": "헬스케어",
-        "price": 481.92,
-        "change_pct": 0.17,
-        "market_cap": 260676072524
+        "price": 471.67,
+        "change_pct": -2.13,
+        "market_cap": 255131729751
       },
       {
         "ticker": "MMM",
         "name": "3M",
         "sector": "산업재",
-        "price": 192.73,
-        "change_pct": 0.65,
-        "market_cap": 99589288589
+        "price": 184.46,
+        "change_pct": -4.29,
+        "market_cap": 95315940689
       },
       {
         "ticker": "DIS",
         "name": "Disney",
         "sector": "경기소비재",
-        "price": 133.17,
-        "change_pct": 0.08,
-        "market_cap": 227458307760
+        "price": 132.41,
+        "change_pct": -0.57,
+        "market_cap": 226160214594
       },
       {
         "ticker": "IBM",
         "name": "IBM",
         "sector": "기술",
-        "price": 283.59,
-        "change_pct": -0.91,
-        "market_cap": 268026805628
+        "price": 278.38,
+        "change_pct": -1.84,
+        "market_cap": 263102734310
       },
       {
         "ticker": "HON",
         "name": "Honeywell",
         "sector": "산업재",
-        "price": 235.83,
-        "change_pct": 1.78,
-        "market_cap": 74842659881
+        "price": 227.16,
+        "change_pct": -3.68,
+        "market_cap": 72091162111
       },
       {
         "ticker": "VZ",
         "name": "Verizon",
         "sector": "통신서비스",
-        "price": 48.4,
-        "change_pct": -1.28,
-        "market_cap": 200598565786
+        "price": 48.01,
+        "change_pct": -0.81,
+        "market_cap": 198982159154
       }
     ],
     "kospi200": [
@@ -913,8 +913,8 @@
         "ticker": "005930",
         "name": "삼성전자",
         "sector": "IT",
-        "price": 186100,
-        "change_pct": 2.03,
+        "price": 179600,
+        "change_pct": -3.8,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -922,8 +922,8 @@
         "ticker": "000660",
         "name": "SK하이닉스",
         "sector": "IT",
-        "price": 1254000,
-        "change_pct": 1.79,
+        "price": 1194000,
+        "change_pct": -4.71,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -931,8 +931,8 @@
         "ticker": "035420",
         "name": "NAVER",
         "sector": "IT",
-        "price": 164100,
-        "change_pct": 0.37,
+        "price": 160100,
+        "change_pct": -2.85,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -940,8 +940,8 @@
         "ticker": "005380",
         "name": "현대차",
         "sector": "경기소비재",
-        "price": 275000,
-        "change_pct": 0.55,
+        "price": 274000,
+        "change_pct": -0.9,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -949,8 +949,8 @@
         "ticker": "207940",
         "name": "삼성바이오로직스",
         "sector": "헬스케어",
-        "price": 1455000,
-        "change_pct": 2.11,
+        "price": 1451000,
+        "change_pct": 0.0,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -958,8 +958,8 @@
         "ticker": "068270",
         "name": "셀트리온",
         "sector": "헬스케어",
-        "price": 221500,
-        "change_pct": -0.23,
+        "price": 218500,
+        "change_pct": -1.58,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -967,8 +967,8 @@
         "ticker": "006400",
         "name": "삼성SDI",
         "sector": "에너지",
-        "price": 470500,
-        "change_pct": 2.06,
+        "price": 460000,
+        "change_pct": -2.75,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -976,8 +976,8 @@
         "ticker": "051910",
         "name": "LG화학",
         "sector": "소재",
-        "price": 258000,
-        "change_pct": 0.78,
+        "price": 250500,
+        "change_pct": -3.47,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -985,8 +985,8 @@
         "ticker": "003550",
         "name": "LG",
         "sector": "산업재",
-        "price": 107800,
-        "change_pct": -1.37,
+        "price": 107300,
+        "change_pct": -0.83,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -994,8 +994,8 @@
         "ticker": "035720",
         "name": "카카오",
         "sector": "IT",
-        "price": 31800,
-        "change_pct": 2.25,
+        "price": 30700,
+        "change_pct": -3.76,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1003,8 +1003,8 @@
         "ticker": "055550",
         "name": "신한지주",
         "sector": "금융",
-        "price": 91800,
-        "change_pct": -1.18,
+        "price": 86900,
+        "change_pct": -5.54,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1012,8 +1012,8 @@
         "ticker": "105560",
         "name": "KB금융",
         "sector": "금융",
-        "price": 153500,
-        "change_pct": -0.84,
+        "price": 146100,
+        "change_pct": -4.88,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1021,8 +1021,8 @@
         "ticker": "000270",
         "name": "기아",
         "sector": "경기소비재",
-        "price": 98000,
-        "change_pct": -0.2,
+        "price": 98100,
+        "change_pct": 0.0,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1030,8 +1030,8 @@
         "ticker": "096770",
         "name": "SK이노베이션",
         "sector": "에너지",
-        "price": 99000,
-        "change_pct": -0.4,
+        "price": 95400,
+        "change_pct": -3.83,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1039,8 +1039,8 @@
         "ticker": "018260",
         "name": "삼성에스디에스",
         "sector": "IT",
-        "price": 294500,
-        "change_pct": 6.51,
+        "price": 280000,
+        "change_pct": -5.72,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1048,8 +1048,8 @@
         "ticker": "066570",
         "name": "LG전자",
         "sector": "기타",
-        "price": 152600,
-        "change_pct": 2.69,
+        "price": 147900,
+        "change_pct": -3.4,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1057,8 +1057,8 @@
         "ticker": "028260",
         "name": "삼성물산",
         "sector": "기타",
-        "price": 312000,
-        "change_pct": 2.46,
+        "price": 303000,
+        "change_pct": -3.04,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1066,8 +1066,8 @@
         "ticker": "011200",
         "name": "HMM",
         "sector": "기타",
-        "price": 24800,
-        "change_pct": 0.2,
+        "price": 23800,
+        "change_pct": -3.64,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1075,8 +1075,8 @@
         "ticker": "034730",
         "name": "SK",
         "sector": "기타",
-        "price": 599000,
-        "change_pct": 1.87,
+        "price": 584000,
+        "change_pct": -3.15,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1084,8 +1084,8 @@
         "ticker": "032830",
         "name": "삼성생명",
         "sector": "기타",
-        "price": 279500,
-        "change_pct": 0.36,
+        "price": 267000,
+        "change_pct": -4.81,
         "market_cap": 0,
         "pe_ratio": null
       }
@@ -1095,8 +1095,8 @@
         "ticker": "086900",
         "name": "메디톡스",
         "sector": "기타",
-        "price": 77900,
-        "change_pct": 3.04,
+        "price": 76900,
+        "change_pct": -0.9,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1104,8 +1104,8 @@
         "ticker": "263750",
         "name": "펄어비스",
         "sector": "기타",
-        "price": 34800,
-        "change_pct": 4.04,
+        "price": 34100,
+        "change_pct": -2.29,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1113,8 +1113,8 @@
         "ticker": "196170",
         "name": "알테오젠",
         "sector": "기타",
-        "price": 179800,
-        "change_pct": 0.39,
+        "price": 170000,
+        "change_pct": -5.66,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1122,8 +1122,8 @@
         "ticker": "145020",
         "name": "휴젤",
         "sector": "기타",
-        "price": 212500,
-        "change_pct": 1.19,
+        "price": 209500,
+        "change_pct": -1.41,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1131,8 +1131,8 @@
         "ticker": "293490",
         "name": "카카오게임즈",
         "sector": "기타",
-        "price": 12690,
-        "change_pct": -0.39,
+        "price": 12920,
+        "change_pct": 1.41,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1140,8 +1140,8 @@
         "ticker": "357780",
         "name": "솔브레인",
         "sector": "기타",
-        "price": 246000,
-        "change_pct": 0.0,
+        "price": 232500,
+        "change_pct": -6.06,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1149,8 +1149,8 @@
         "ticker": "112040",
         "name": "위메이드",
         "sector": "기타",
-        "price": 15590,
-        "change_pct": 1.56,
+        "price": 15050,
+        "change_pct": -3.4,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1158,8 +1158,8 @@
         "ticker": "041510",
         "name": "에스엠",
         "sector": "기타",
-        "price": 88300,
-        "change_pct": 0.34,
+        "price": 88500,
+        "change_pct": 0.0,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1167,8 +1167,8 @@
         "ticker": "039030",
         "name": "이오테크닉스",
         "sector": "기타",
-        "price": 299000,
-        "change_pct": 3.1,
+        "price": 283500,
+        "change_pct": -5.66,
         "market_cap": 0,
         "pe_ratio": null
       }
@@ -1216,23 +1216,23 @@
       "name": "경기소비재",
       "emoji": "🛍️",
       "etf": "XLY",
-      "change_pct": -0.41,
+      "change_pct": -2.01,
       "stocks": [
         {
           "ticker": "AMZN",
-          "change_pct": -0.72
+          "change_pct": -2.97
         },
         {
           "ticker": "TSLA",
-          "change_pct": -4.3
+          "change_pct": -0.33
         },
         {
           "ticker": "MCD",
-          "change_pct": -0.37
+          "change_pct": 0.36
         },
         {
           "ticker": "NKE",
-          "change_pct": 2.53
+          "change_pct": -3.29
         }
       ]
     },
@@ -1240,19 +1240,19 @@
       "name": "유틸리티",
       "emoji": "⚡",
       "etf": "XLU",
-      "change_pct": 0.0,
+      "change_pct": -1.92,
       "stocks": [
         {
           "ticker": "NEE",
-          "change_pct": -0.56
+          "change_pct": -2.92
         },
         {
           "ticker": "DUK",
-          "change_pct": -0.68
+          "change_pct": -0.53
         },
         {
           "ticker": "SO",
-          "change_pct": -0.81
+          "change_pct": -0.65
         }
       ]
     },
@@ -1260,23 +1260,23 @@
       "name": "산업재",
       "emoji": "🏭",
       "etf": "XLI",
-      "change_pct": 1.09,
+      "change_pct": -3.63,
       "stocks": [
         {
           "ticker": "HON",
-          "change_pct": 1.78
+          "change_pct": -3.68
         },
         {
           "ticker": "UPS",
-          "change_pct": -0.65
+          "change_pct": -4.02
         },
         {
           "ticker": "RTX",
-          "change_pct": 1.0
+          "change_pct": -0.44
         },
         {
           "ticker": "CAT",
-          "change_pct": 2.04
+          "change_pct": -7.77
         }
       ]
     },
@@ -1284,23 +1284,23 @@
       "name": "통신서비스",
       "emoji": "📡",
       "etf": "XLC",
-      "change_pct": -0.38,
+      "change_pct": -1.63,
       "stocks": [
         {
           "ticker": "GOOGL",
-          "change_pct": -0.71
+          "change_pct": -3.74
         },
         {
           "ticker": "META",
-          "change_pct": -1.43
+          "change_pct": -0.28
         },
         {
           "ticker": "NFLX",
-          "change_pct": 0.81
+          "change_pct": 0.08
         },
         {
           "ticker": "VZ",
-          "change_pct": -1.28
+          "change_pct": -0.81
         }
       ]
     },
@@ -1308,23 +1308,23 @@
       "name": "헬스케어",
       "emoji": "💊",
       "etf": "XLV",
-      "change_pct": -0.7,
+      "change_pct": -2.27,
       "stocks": [
         {
           "ticker": "UNH",
-          "change_pct": -0.53
+          "change_pct": -3.8
         },
         {
           "ticker": "LLY",
-          "change_pct": -1.15
+          "change_pct": -2.68
         },
         {
           "ticker": "ABBV",
-          "change_pct": 0.22
+          "change_pct": 0.51
         },
         {
           "ticker": "TMO",
-          "change_pct": -2.49
+          "change_pct": -3.23
         }
       ]
     },
@@ -1332,23 +1332,23 @@
       "name": "금융",
       "emoji": "💰",
       "etf": "XLF",
-      "change_pct": -0.3,
+      "change_pct": -2.72,
       "stocks": [
         {
           "ticker": "JPM",
-          "change_pct": 0.37
+          "change_pct": -3.04
         },
         {
           "ticker": "BAC",
-          "change_pct": -0.21
+          "change_pct": -2.41
         },
         {
           "ticker": "GS",
-          "change_pct": 1.24
+          "change_pct": -3.13
         },
         {
           "ticker": "V",
-          "change_pct": 0.51
+          "change_pct": -2.09
         }
       ]
     },
@@ -1356,23 +1356,23 @@
       "name": "기술",
       "emoji": "🔧",
       "etf": "XLK",
-      "change_pct": 0.83,
+      "change_pct": -4.15,
       "stocks": [
         {
           "ticker": "AAPL",
-          "change_pct": -0.5
+          "change_pct": -3.08
         },
         {
           "ticker": "MSFT",
-          "change_pct": -3.98
+          "change_pct": -3.56
         },
         {
           "ticker": "NVDA",
-          "change_pct": 2.28
+          "change_pct": -5.46
         },
         {
           "ticker": "AVGO",
-          "change_pct": 1.39
+          "change_pct": 1.99
         }
       ]
     },
@@ -1380,23 +1380,23 @@
       "name": "필수소비재",
       "emoji": "🧴",
       "etf": "XLP",
-      "change_pct": -0.64,
+      "change_pct": -1.62,
       "stocks": [
         {
           "ticker": "PG",
-          "change_pct": -0.31
+          "change_pct": -1.59
         },
         {
           "ticker": "KO",
-          "change_pct": -1.0
+          "change_pct": -0.94
         },
         {
           "ticker": "WMT",
-          "change_pct": -0.07
+          "change_pct": -1.27
         },
         {
           "ticker": "COST",
-          "change_pct": -0.42
+          "change_pct": -1.38
         }
       ]
     },
@@ -1404,19 +1404,19 @@
       "name": "에너지",
       "emoji": "🛢️",
       "etf": "XLE",
-      "change_pct": 0.26,
+      "change_pct": -1.64,
       "stocks": [
         {
           "ticker": "XOM",
-          "change_pct": 0.35
+          "change_pct": -1.41
         },
         {
           "ticker": "CVX",
-          "change_pct": -0.04
+          "change_pct": -1.08
         },
         {
           "ticker": "COP",
-          "change_pct": -0.46
+          "change_pct": -0.68
         }
       ]
     },
@@ -1424,19 +1424,19 @@
       "name": "소재",
       "emoji": "⚗️",
       "etf": "XLB",
-      "change_pct": 1.27,
+      "change_pct": -3.92,
       "stocks": [
         {
           "ticker": "LIN",
-          "change_pct": 0.49
+          "change_pct": -2.3
         },
         {
           "ticker": "APD",
-          "change_pct": -0.49
+          "change_pct": -3.62
         },
         {
           "ticker": "ECL",
-          "change_pct": 0.08
+          "change_pct": -3.17
         }
       ]
     },
@@ -1444,19 +1444,19 @@
       "name": "부동산",
       "emoji": "🏢",
       "etf": "XLRE",
-      "change_pct": 0.29,
+      "change_pct": -1.88,
       "stocks": [
         {
           "ticker": "AMT",
-          "change_pct": 2.08
+          "change_pct": -1.38
         },
         {
           "ticker": "PLD",
-          "change_pct": -0.61
+          "change_pct": -2.17
         },
         {
           "ticker": "EQIX",
-          "change_pct": 2.22
+          "change_pct": -3.66
         }
       ]
     }
@@ -1536,47 +1536,7 @@
         "start": "2026-12-07",
         "end": "2026-12-11"
       },
-      "items": [
-        {
-          "ticker": "AVGO",
-          "company": "Broadcom Inc.",
-          "date": "2026-12-09",
-          "weekday": "수",
-          "timing": "AMC",
-          "time_str": "미정",
-          "market_cap": 1510233341952,
-          "market_cap_tier": "large",
-          "eps_estimate": null,
-          "eps_actual": null,
-          "surprise_pct": null
-        },
-        {
-          "ticker": "ADBE",
-          "company": "Adobe Inc.",
-          "date": "2026-12-09",
-          "weekday": "수",
-          "timing": "AMC",
-          "time_str": "미정",
-          "market_cap": 80992526336,
-          "market_cap_tier": "large",
-          "eps_estimate": null,
-          "eps_actual": null,
-          "surprise_pct": null
-        },
-        {
-          "ticker": "COST",
-          "company": "Costco Wholesale Corporation",
-          "date": "2026-12-10",
-          "weekday": "목",
-          "timing": "AMC",
-          "time_str": "미정",
-          "market_cap": 479133597696,
-          "market_cap_tier": "large",
-          "eps_estimate": null,
-          "eps_actual": null,
-          "surprise_pct": null
-        }
-      ]
+      "items": []
     },
     "next_week": {
       "range": {
@@ -1591,7 +1551,7 @@
           "weekday": "월",
           "timing": "AMC",
           "time_str": "미정",
-          "market_cap": 309744304128,
+          "market_cap": 301669449728,
           "market_cap_tier": "large",
           "eps_estimate": null,
           "eps_actual": null,
@@ -1604,7 +1564,7 @@
           "weekday": "목",
           "timing": "AMC",
           "time_str": "미정",
-          "market_cap": 143962718208,
+          "market_cap": 141806534656,
           "market_cap_tier": "large",
           "eps_estimate": null,
           "eps_actual": null,
@@ -1615,176 +1575,6 @@
   },
   "economic_calendar": {
     "yesterday": [
-      {
-        "event_id": "2026/12/09 01:30:00",
-        "time_kst": "01:30",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "Atlanta Fed GDPNow  (Q4)",
-        "importance": 2,
-        "actual": "1.6%",
-        "forecast": "3.1%",
-        "previous": "3.1%",
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 02:00:00",
-        "time_kst": "02:00",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "EIA Short-Term Energy Outlook",
-        "importance": 2,
-        "actual": null,
-        "forecast": null,
-        "previous": null,
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 03:00:00",
-        "time_kst": "03:00",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "10-Year Note Auction",
-        "importance": 3,
-        "actual": "4.977%",
-        "forecast": null,
-        "previous": "5.020%",
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 06:30:00",
-        "time_kst": "06:30",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "API Weekly Crude Oil Stock",
-        "importance": 2,
-        "actual": "2.231M",
-        "forecast": "1.500M",
-        "previous": "-1.191M",
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 09:30:00",
-        "time_kst": "09:30",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "RBA Chart Pack Release",
-        "importance": 1,
-        "actual": null,
-        "forecast": null,
-        "previous": null,
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 10:00:00",
-        "time_kst": "10:00",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "RBA Rate Statement",
-        "importance": 2,
-        "actual": null,
-        "forecast": null,
-        "previous": null,
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 19:00:00",
-        "time_kst": "19:00",
-        "country": "GB",
-        "flag": "🇬🇧",
-        "name": "BoE Breeden Speaks",
-        "importance": 1,
-        "actual": null,
-        "forecast": null,
-        "previous": null,
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 21:00:00",
-        "time_kst": "21:00",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "MBA 30-Year Mortgage Rate",
-        "importance": 1,
-        "actual": "7.35%",
-        "forecast": null,
-        "previous": "7.28%",
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 21:00:00",
-        "time_kst": "21:00",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "MBA Mortgage Applications (WoW)",
-        "importance": 1,
-        "actual": "-0.8%",
-        "forecast": null,
-        "previous": "-3.6%",
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 21:00:00",
-        "time_kst": "21:00",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "MBA Purchase Index",
-        "importance": 1,
-        "actual": "149.0",
-        "forecast": null,
-        "previous": "155.0",
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 21:00:00",
-        "time_kst": "21:00",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "Mortgage Market Index",
-        "importance": 1,
-        "actual": "202.8",
-        "forecast": null,
-        "previous": "204.4",
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 21:00:00",
-        "time_kst": "21:00",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "Mortgage Refinance Index",
-        "importance": 1,
-        "actual": "505.4",
-        "forecast": null,
-        "previous": "468.5",
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 23:45:00",
-        "time_kst": "23:45",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "BoC Rate Statement",
-        "importance": 2,
-        "actual": null,
-        "forecast": null,
-        "previous": null,
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/09 23:45:00",
-        "time_kst": "23:45",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "BoC Interest Rate Decision",
-        "importance": 3,
-        "actual": "2.75%",
-        "forecast": "2.75%",
-        "previous": "2.50%",
-        "is_next_release": false
-      }
-    ],
-    "today": [
       {
         "event_id": "2026/12/10 00:00:00",
         "time_kst": "00:00",
@@ -2116,11 +1906,10 @@
         "flag": "🇬🇧",
         "name": "5-Year Treasury Gilt Auction",
         "importance": 1,
-        "actual": null,
+        "actual": "4.852%",
         "forecast": null,
         "previous": "4.944%",
-        "is_next_release": true,
-        "next_release_datetime": "2026-12-10T19:30:00+09:00"
+        "is_next_release": false
       },
       {
         "event_id": "2026/12/10 20:00:00",
@@ -2129,9 +1918,141 @@
         "flag": "🇬🇧",
         "name": "Thomson Reuters IPSOS PCSI  (Dec)",
         "importance": 1,
-        "actual": null,
+        "actual": "44.0",
         "forecast": null,
         "previous": "44.0",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:41",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Algeria (Barrel)",
+        "importance": 1,
+        "actual": "1.01M",
+        "forecast": null,
+        "previous": "1.01M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:42",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Congo (Barrel)",
+        "importance": 1,
+        "actual": "0.27M",
+        "forecast": null,
+        "previous": "0.28M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:42",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Gabon (Barrel)",
+        "importance": 1,
+        "actual": "0.21M",
+        "forecast": null,
+        "previous": "0.21M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:42",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Guinea (Barrel)",
+        "importance": 1,
+        "actual": "0.04M",
+        "forecast": null,
+        "previous": "0.05M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:42",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude oil Production Iran (Barrel)",
+        "importance": 1,
+        "actual": "1.75M",
+        "forecast": null,
+        "previous": "1.75M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:43",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude oil Production Iraq (Barrel)",
+        "importance": 1,
+        "actual": "4.58M",
+        "forecast": null,
+        "previous": "4.40M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:43",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Kuwait (Barrel)",
+        "importance": 1,
+        "actual": "2.15M",
+        "forecast": null,
+        "previous": "2.10M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:43",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Libya (Barrel)",
+        "importance": 1,
+        "actual": "1.20M",
+        "forecast": null,
+        "previous": "1.20M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:43",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Nigeria (Barrel)",
+        "importance": 1,
+        "actual": "1.72M",
+        "forecast": null,
+        "previous": "1.70M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:44",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude oil Production Saudi Arabia (Barrel)",
+        "importance": 1,
+        "actual": "9.00M",
+        "forecast": null,
+        "previous": "9.00M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:44",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude oil Production Venezuela (Barrel)",
+        "importance": 1,
+        "actual": "1.12M",
+        "forecast": null,
+        "previous": "1.17M",
         "is_next_release": false
       },
       {
@@ -2141,9 +2062,9 @@
         "flag": "🇺🇸",
         "name": "Continuing Jobless Claims",
         "importance": 2,
-        "actual": null,
+        "actual": "1,661K",
         "forecast": "1,720K",
-        "previous": "1,730K",
+        "previous": "1,712K",
         "is_next_release": false
       },
       {
@@ -2153,7 +2074,7 @@
         "flag": "🇺🇸",
         "name": "Core CPI (MoM)  (Nov)",
         "importance": 3,
-        "actual": null,
+        "actual": "0.2%",
         "forecast": "0.2%",
         "previous": "0.3%",
         "is_next_release": false
@@ -2165,7 +2086,7 @@
         "flag": "🇺🇸",
         "name": "Core CPI (YoY)  (Nov)",
         "importance": 2,
-        "actual": null,
+        "actual": "2.9%",
         "forecast": "2.9%",
         "previous": "2.6%",
         "is_next_release": false
@@ -2177,7 +2098,7 @@
         "flag": "🇺🇸",
         "name": "Core CPI Index  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "340.73",
         "forecast": null,
         "previous": "339.90",
         "is_next_release": false
@@ -2189,7 +2110,7 @@
         "flag": "🇺🇸",
         "name": "CPI (MoM)  (Nov)",
         "importance": 3,
-        "actual": null,
+        "actual": "-0.1%",
         "forecast": "-0.1%",
         "previous": "0.4%",
         "is_next_release": false
@@ -2201,7 +2122,7 @@
         "flag": "🇺🇸",
         "name": "CPI (YoY)  (Nov)",
         "importance": 3,
-        "actual": null,
+        "actual": "3.7%",
         "forecast": "3.7%",
         "previous": "3.7%",
         "is_next_release": false
@@ -2213,7 +2134,7 @@
         "flag": "🇺🇸",
         "name": "CPI Index, n.s.a.  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "336.04",
         "forecast": "335.89",
         "previous": "337.51",
         "is_next_release": false
@@ -2225,7 +2146,7 @@
         "flag": "🇺🇸",
         "name": "CPI Index, s.a  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "337.20",
         "forecast": null,
         "previous": "337.48",
         "is_next_release": false
@@ -2237,7 +2158,7 @@
         "flag": "🇺🇸",
         "name": "CPI, n.s.a (MoM)  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "-0.44%",
         "forecast": null,
         "previous": "0.17%",
         "is_next_release": false
@@ -2249,7 +2170,7 @@
         "flag": "🇺🇸",
         "name": "Initial Jobless Claims",
         "importance": 3,
-        "actual": null,
+        "actual": "193K",
         "forecast": "192K",
         "previous": "181K",
         "is_next_release": false
@@ -2261,7 +2182,7 @@
         "flag": "🇺🇸",
         "name": "Jobless Claims 4-Week Avg.",
         "importance": 1,
-        "actual": null,
+        "actual": "191.75K",
         "forecast": null,
         "previous": "194.00K",
         "is_next_release": false
@@ -2273,25 +2194,13 @@
         "flag": "🇺🇸",
         "name": "Real Earnings (MoM)  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "0.3%",
         "forecast": null,
         "previous": "0.0%",
         "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/10 23:45:00",
-        "time_kst": "23:45",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "BoC Interest Rate Decision",
-        "importance": 3,
-        "actual": null,
-        "forecast": "2.75%",
-        "previous": "2.50%",
-        "is_next_release": false
       }
     ],
-    "tomorrow": [
+    "today": [
       {
         "event_id": "2026/12/11 00:30:00",
         "time_kst": "00:30",
@@ -2299,7 +2208,7 @@
         "flag": "🇺🇸",
         "name": "Natural Gas Storage",
         "importance": 1,
-        "actual": null,
+        "actual": "-23B",
         "forecast": "-27B",
         "previous": "-24B",
         "is_next_release": false
@@ -2311,7 +2220,7 @@
         "flag": "🇺🇸",
         "name": "Cleveland CPI (MoM)  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "0.3%",
         "forecast": null,
         "previous": "0.3%",
         "is_next_release": false
@@ -2323,7 +2232,7 @@
         "flag": "🇺🇸",
         "name": "4-Week Bill Auction",
         "importance": 1,
-        "actual": null,
+        "actual": "4.105%",
         "forecast": null,
         "previous": "4.100%",
         "is_next_release": false
@@ -2335,7 +2244,7 @@
         "flag": "🇺🇸",
         "name": "8-Week Bill Auction",
         "importance": 1,
-        "actual": null,
+        "actual": "4.200%",
         "forecast": null,
         "previous": "4.160%",
         "is_next_release": false
@@ -2359,7 +2268,7 @@
         "flag": "🇺🇸",
         "name": "30-Year Bond Auction",
         "importance": 3,
-        "actual": null,
+        "actual": "5.300%",
         "forecast": null,
         "previous": "5.441%",
         "is_next_release": false
@@ -2371,7 +2280,7 @@
         "flag": "🇺🇸",
         "name": "Federal Budget Balance  (Nov)",
         "importance": 2,
-        "actual": null,
+        "actual": "-183.0B",
         "forecast": "-264.7B",
         "previous": "-404.0B",
         "is_next_release": false
@@ -2383,7 +2292,7 @@
         "flag": "🇺🇸",
         "name": "Fed's Balance Sheet",
         "importance": 2,
-        "actual": null,
+        "actual": "6,743B",
         "forecast": null,
         "previous": "6,738B",
         "is_next_release": false
@@ -2395,7 +2304,7 @@
         "flag": "🇺🇸",
         "name": "Reserve Balances with Federal Reserve Banks",
         "importance": 1,
-        "actual": null,
+        "actual": "3.042T",
         "forecast": null,
         "previous": "2.911T",
         "is_next_release": false
@@ -2407,7 +2316,7 @@
         "flag": "🇺🇸",
         "name": "Thomson Reuters IPSOS PCSI  (Dec)",
         "importance": 1,
-        "actual": null,
+        "actual": "43.50",
         "forecast": null,
         "previous": "44.06",
         "is_next_release": false
@@ -2419,8 +2328,8 @@
         "flag": "🇬🇧",
         "name": "U.K. Construction Output (YoY)  (Oct)",
         "importance": 1,
-        "actual": null,
-        "forecast": null,
+        "actual": "0.6%",
+        "forecast": "-0.3%",
         "previous": "-1.5%",
         "is_next_release": false
       },
@@ -2431,9 +2340,9 @@
         "flag": "🇬🇧",
         "name": "Construction Output (MoM)  (Oct)",
         "importance": 1,
-        "actual": null,
-        "forecast": "-0.4%",
-        "previous": "0.8%",
+        "actual": "0.7%",
+        "forecast": "-0.3%",
+        "previous": "0.5%",
         "is_next_release": false
       },
       {
@@ -2443,7 +2352,7 @@
         "flag": "🇬🇧",
         "name": "GDP (MoM)  (Oct)",
         "importance": 3,
-        "actual": null,
+        "actual": "0.0%",
         "forecast": "0.1%",
         "previous": "0.2%",
         "is_next_release": false
@@ -2455,8 +2364,8 @@
         "flag": "🇬🇧",
         "name": "GDP (YoY)  (Oct)",
         "importance": 1,
-        "actual": null,
-        "forecast": null,
+        "actual": "2.2%",
+        "forecast": "2.4%",
         "previous": "2.1%",
         "is_next_release": false
       },
@@ -2467,7 +2376,7 @@
         "flag": "🇬🇧",
         "name": "Index of Services",
         "importance": 1,
-        "actual": null,
+        "actual": "0.6%",
         "forecast": "0.6%",
         "previous": "0.9%",
         "is_next_release": false
@@ -2479,8 +2388,8 @@
         "flag": "🇬🇧",
         "name": "Industrial Production (YoY)  (Oct)",
         "importance": 1,
-        "actual": null,
-        "forecast": null,
+        "actual": "1.8%",
+        "forecast": "1.4%",
         "previous": "3.1%",
         "is_next_release": false
       },
@@ -2491,8 +2400,8 @@
         "flag": "🇬🇧",
         "name": "Industrial Production (MoM)  (Oct)",
         "importance": 2,
-        "actual": null,
-        "forecast": "0.0%",
+        "actual": "0.3%",
+        "forecast": "-0.1%",
         "previous": "0.3%",
         "is_next_release": false
       },
@@ -2503,8 +2412,8 @@
         "flag": "🇬🇧",
         "name": "Manufacturing Production (YoY)  (Oct)",
         "importance": 1,
-        "actual": null,
-        "forecast": null,
+        "actual": "3.6%",
+        "forecast": "3.9%",
         "previous": "4.4%",
         "is_next_release": false
       },
@@ -2515,8 +2424,8 @@
         "flag": "🇬🇧",
         "name": "Manufacturing Production (MoM)  (Oct)",
         "importance": 2,
-        "actual": null,
-        "forecast": "-0.1%",
+        "actual": "-0.4%",
+        "forecast": "0.0%",
         "previous": "0.7%",
         "is_next_release": false
       },
@@ -2527,8 +2436,8 @@
         "flag": "🇬🇧",
         "name": "Monthly GDP 3M/3M Change  (Oct)",
         "importance": 2,
-        "actual": null,
-        "forecast": "0.1%",
+        "actual": "0.6%",
+        "forecast": "0.6%",
         "previous": "0.7%",
         "is_next_release": false
       },
@@ -2539,7 +2448,7 @@
         "flag": "🇬🇧",
         "name": "Trade Balance  (Oct)",
         "importance": 2,
-        "actual": null,
+        "actual": "-22.37B",
         "forecast": "-21.00B",
         "previous": "-22.29B",
         "is_next_release": false
@@ -2551,7 +2460,7 @@
         "flag": "🇬🇧",
         "name": "Trade Balance Non-EU  (Oct)",
         "importance": 2,
-        "actual": null,
+        "actual": "-9.77B",
         "forecast": null,
         "previous": "-8.99B",
         "is_next_release": false
@@ -2575,7 +2484,7 @@
         "flag": "🇬🇧",
         "name": "Inflation Expectations",
         "importance": 1,
-        "actual": null,
+        "actual": "3.5%",
         "forecast": null,
         "previous": "3.2%",
         "is_next_release": false
@@ -2590,7 +2499,8 @@
         "actual": null,
         "forecast": null,
         "previous": "0.6%",
-        "is_next_release": false
+        "is_next_release": true,
+        "next_release_datetime": "2026-12-11T21:00:00+09:00"
       },
       {
         "event_id": "2026/12/11 22:30:00",
@@ -2638,6 +2548,224 @@
         "actual": null,
         "forecast": null,
         "previous": null,
+        "is_next_release": false
+      }
+    ],
+    "tomorrow": [
+      {
+        "event_id": "2026/12/12 03:00:00",
+        "time_kst": "03:00",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "U.S. Baker Hughes Oil Rig Count",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": "470",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 03:00:00",
+        "time_kst": "03:00",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "U.S. Baker Hughes Total Rig Count",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": "607",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 04:00:00",
+        "time_kst": "04:00",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "Fed Governor Cook Speaks",
+        "importance": 1,
+        "actual": null,
+        "forecast": null,
+        "previous": null,
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 04:00:00",
+        "time_kst": "04:00",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "Fed Waller Speaks",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": null,
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "GB",
+        "flag": "🇬🇧",
+        "name": "CFTC GBP speculative net positions",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": "-36.0K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC Aluminium speculative net positions",
+        "importance": 1,
+        "actual": null,
+        "forecast": null,
+        "previous": "-2.3K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC Copper speculative net positions",
+        "importance": 1,
+        "actual": null,
+        "forecast": null,
+        "previous": "8.2K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC Corn speculative net positions",
+        "importance": 1,
+        "actual": null,
+        "forecast": null,
+        "previous": "22.0K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC Crude Oil speculative net positions",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": "41.6K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC Gold speculative net positions",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": "151.2K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC Nasdaq 100 speculative net positions",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": "15.8K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC Natural Gas speculative net positions",
+        "importance": 1,
+        "actual": null,
+        "forecast": null,
+        "previous": "-257.3K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC S&P 500 speculative net positions",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": "-41.4K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC Silver speculative net positions",
+        "importance": 1,
+        "actual": null,
+        "forecast": null,
+        "previous": "14.5K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC Soybeans speculative net positions",
+        "importance": 1,
+        "actual": null,
+        "forecast": null,
+        "previous": "168.0K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC Wheat speculative net positions",
+        "importance": 1,
+        "actual": null,
+        "forecast": null,
+        "previous": "-58.4K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC CAD speculative net positions",
+        "importance": 1,
+        "actual": null,
+        "forecast": null,
+        "previous": "-65.1K",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/12 05:30:00",
+        "time_kst": "05:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "CFTC AUD speculative net positions",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": "-167.4K",
         "is_next_release": false
       }
     ],
@@ -3573,7 +3701,7 @@
         "flag": "🇬🇧",
         "name": "5-Year Treasury Gilt Auction",
         "importance": 1,
-        "actual": null,
+        "actual": "4.852%",
         "forecast": null,
         "previous": "4.944%",
         "is_next_release": false
@@ -3585,9 +3713,141 @@
         "flag": "🇬🇧",
         "name": "Thomson Reuters IPSOS PCSI  (Dec)",
         "importance": 1,
-        "actual": null,
+        "actual": "44.0",
         "forecast": null,
         "previous": "44.0",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:41",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Algeria (Barrel)",
+        "importance": 1,
+        "actual": "1.01M",
+        "forecast": null,
+        "previous": "1.01M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:42",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Congo (Barrel)",
+        "importance": 1,
+        "actual": "0.27M",
+        "forecast": null,
+        "previous": "0.28M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:42",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Gabon (Barrel)",
+        "importance": 1,
+        "actual": "0.21M",
+        "forecast": null,
+        "previous": "0.21M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:42",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Guinea (Barrel)",
+        "importance": 1,
+        "actual": "0.04M",
+        "forecast": null,
+        "previous": "0.05M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:42",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude oil Production Iran (Barrel)",
+        "importance": 1,
+        "actual": "1.75M",
+        "forecast": null,
+        "previous": "1.75M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:43",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude oil Production Iraq (Barrel)",
+        "importance": 1,
+        "actual": "4.58M",
+        "forecast": null,
+        "previous": "4.40M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:43",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Kuwait (Barrel)",
+        "importance": 1,
+        "actual": "2.15M",
+        "forecast": null,
+        "previous": "2.10M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:43",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Libya (Barrel)",
+        "importance": 1,
+        "actual": "1.20M",
+        "forecast": null,
+        "previous": "1.20M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:43",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude Oil Production Nigeria (Barrel)",
+        "importance": 1,
+        "actual": "1.72M",
+        "forecast": null,
+        "previous": "1.70M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:44",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude oil Production Saudi Arabia (Barrel)",
+        "importance": 1,
+        "actual": "9.00M",
+        "forecast": null,
+        "previous": "9.00M",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/10 20:59:44",
+        "time_kst": "20:59",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "OPEC Crude oil Production Venezuela (Barrel)",
+        "importance": 1,
+        "actual": "1.12M",
+        "forecast": null,
+        "previous": "1.17M",
         "is_next_release": false
       },
       {
@@ -3597,9 +3857,9 @@
         "flag": "🇺🇸",
         "name": "Continuing Jobless Claims",
         "importance": 2,
-        "actual": null,
+        "actual": "1,661K",
         "forecast": "1,720K",
-        "previous": "1,730K",
+        "previous": "1,712K",
         "is_next_release": false
       },
       {
@@ -3609,7 +3869,7 @@
         "flag": "🇺🇸",
         "name": "Core CPI (MoM)  (Nov)",
         "importance": 3,
-        "actual": null,
+        "actual": "0.2%",
         "forecast": "0.2%",
         "previous": "0.3%",
         "is_next_release": false
@@ -3621,7 +3881,7 @@
         "flag": "🇺🇸",
         "name": "Core CPI (YoY)  (Nov)",
         "importance": 2,
-        "actual": null,
+        "actual": "2.9%",
         "forecast": "2.9%",
         "previous": "2.6%",
         "is_next_release": false
@@ -3633,7 +3893,7 @@
         "flag": "🇺🇸",
         "name": "Core CPI Index  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "340.73",
         "forecast": null,
         "previous": "339.90",
         "is_next_release": false
@@ -3645,7 +3905,7 @@
         "flag": "🇺🇸",
         "name": "CPI (MoM)  (Nov)",
         "importance": 3,
-        "actual": null,
+        "actual": "-0.1%",
         "forecast": "-0.1%",
         "previous": "0.4%",
         "is_next_release": false
@@ -3657,7 +3917,7 @@
         "flag": "🇺🇸",
         "name": "CPI (YoY)  (Nov)",
         "importance": 3,
-        "actual": null,
+        "actual": "3.7%",
         "forecast": "3.7%",
         "previous": "3.7%",
         "is_next_release": false
@@ -3669,7 +3929,7 @@
         "flag": "🇺🇸",
         "name": "CPI Index, n.s.a.  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "336.04",
         "forecast": "335.89",
         "previous": "337.51",
         "is_next_release": false
@@ -3681,7 +3941,7 @@
         "flag": "🇺🇸",
         "name": "CPI Index, s.a  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "337.20",
         "forecast": null,
         "previous": "337.48",
         "is_next_release": false
@@ -3693,7 +3953,7 @@
         "flag": "🇺🇸",
         "name": "CPI, n.s.a (MoM)  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "-0.44%",
         "forecast": null,
         "previous": "0.17%",
         "is_next_release": false
@@ -3705,7 +3965,7 @@
         "flag": "🇺🇸",
         "name": "Initial Jobless Claims",
         "importance": 3,
-        "actual": null,
+        "actual": "193K",
         "forecast": "192K",
         "previous": "181K",
         "is_next_release": false
@@ -3717,7 +3977,7 @@
         "flag": "🇺🇸",
         "name": "Jobless Claims 4-Week Avg.",
         "importance": 1,
-        "actual": null,
+        "actual": "191.75K",
         "forecast": null,
         "previous": "194.00K",
         "is_next_release": false
@@ -3729,21 +3989,9 @@
         "flag": "🇺🇸",
         "name": "Real Earnings (MoM)  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "0.3%",
         "forecast": null,
         "previous": "0.0%",
-        "is_next_release": false
-      },
-      {
-        "event_id": "2026/12/10 23:45:00",
-        "time_kst": "23:45",
-        "country": "US",
-        "flag": "🇺🇸",
-        "name": "BoC Interest Rate Decision",
-        "importance": 3,
-        "actual": null,
-        "forecast": "2.75%",
-        "previous": "2.50%",
         "is_next_release": false
       },
       {
@@ -3753,7 +4001,7 @@
         "flag": "🇺🇸",
         "name": "Natural Gas Storage",
         "importance": 1,
-        "actual": null,
+        "actual": "-23B",
         "forecast": "-27B",
         "previous": "-24B",
         "is_next_release": false
@@ -3765,7 +4013,7 @@
         "flag": "🇺🇸",
         "name": "Cleveland CPI (MoM)  (Nov)",
         "importance": 1,
-        "actual": null,
+        "actual": "0.3%",
         "forecast": null,
         "previous": "0.3%",
         "is_next_release": false
@@ -3777,7 +4025,7 @@
         "flag": "🇺🇸",
         "name": "4-Week Bill Auction",
         "importance": 1,
-        "actual": null,
+        "actual": "4.105%",
         "forecast": null,
         "previous": "4.100%",
         "is_next_release": false
@@ -3789,7 +4037,7 @@
         "flag": "🇺🇸",
         "name": "8-Week Bill Auction",
         "importance": 1,
-        "actual": null,
+        "actual": "4.200%",
         "forecast": null,
         "previous": "4.160%",
         "is_next_release": false
@@ -3813,7 +4061,7 @@
         "flag": "🇺🇸",
         "name": "30-Year Bond Auction",
         "importance": 3,
-        "actual": null,
+        "actual": "5.300%",
         "forecast": null,
         "previous": "5.441%",
         "is_next_release": false
@@ -3825,7 +4073,7 @@
         "flag": "🇺🇸",
         "name": "Federal Budget Balance  (Nov)",
         "importance": 2,
-        "actual": null,
+        "actual": "-183.0B",
         "forecast": "-264.7B",
         "previous": "-404.0B",
         "is_next_release": false
@@ -3837,7 +4085,7 @@
         "flag": "🇺🇸",
         "name": "Fed's Balance Sheet",
         "importance": 2,
-        "actual": null,
+        "actual": "6,743B",
         "forecast": null,
         "previous": "6,738B",
         "is_next_release": false
@@ -3849,7 +4097,7 @@
         "flag": "🇺🇸",
         "name": "Reserve Balances with Federal Reserve Banks",
         "importance": 1,
-        "actual": null,
+        "actual": "3.042T",
         "forecast": null,
         "previous": "2.911T",
         "is_next_release": false
@@ -3861,7 +4109,7 @@
         "flag": "🇺🇸",
         "name": "Thomson Reuters IPSOS PCSI  (Dec)",
         "importance": 1,
-        "actual": null,
+        "actual": "43.50",
         "forecast": null,
         "previous": "44.06",
         "is_next_release": false
@@ -3873,8 +4121,8 @@
         "flag": "🇬🇧",
         "name": "U.K. Construction Output (YoY)  (Oct)",
         "importance": 1,
-        "actual": null,
-        "forecast": null,
+        "actual": "0.6%",
+        "forecast": "-0.3%",
         "previous": "-1.5%",
         "is_next_release": false
       },
@@ -3885,9 +4133,9 @@
         "flag": "🇬🇧",
         "name": "Construction Output (MoM)  (Oct)",
         "importance": 1,
-        "actual": null,
-        "forecast": "-0.4%",
-        "previous": "0.8%",
+        "actual": "0.7%",
+        "forecast": "-0.3%",
+        "previous": "0.5%",
         "is_next_release": false
       },
       {
@@ -3897,7 +4145,7 @@
         "flag": "🇬🇧",
         "name": "GDP (MoM)  (Oct)",
         "importance": 3,
-        "actual": null,
+        "actual": "0.0%",
         "forecast": "0.1%",
         "previous": "0.2%",
         "is_next_release": false
@@ -3909,8 +4157,8 @@
         "flag": "🇬🇧",
         "name": "GDP (YoY)  (Oct)",
         "importance": 1,
-        "actual": null,
-        "forecast": null,
+        "actual": "2.2%",
+        "forecast": "2.4%",
         "previous": "2.1%",
         "is_next_release": false
       },
@@ -3921,7 +4169,7 @@
         "flag": "🇬🇧",
         "name": "Index of Services",
         "importance": 1,
-        "actual": null,
+        "actual": "0.6%",
         "forecast": "0.6%",
         "previous": "0.9%",
         "is_next_release": false
@@ -3933,8 +4181,8 @@
         "flag": "🇬🇧",
         "name": "Industrial Production (YoY)  (Oct)",
         "importance": 1,
-        "actual": null,
-        "forecast": null,
+        "actual": "1.8%",
+        "forecast": "1.4%",
         "previous": "3.1%",
         "is_next_release": false
       },
@@ -3945,8 +4193,8 @@
         "flag": "🇬🇧",
         "name": "Industrial Production (MoM)  (Oct)",
         "importance": 2,
-        "actual": null,
-        "forecast": "0.0%",
+        "actual": "0.3%",
+        "forecast": "-0.1%",
         "previous": "0.3%",
         "is_next_release": false
       },
@@ -3957,8 +4205,8 @@
         "flag": "🇬🇧",
         "name": "Manufacturing Production (YoY)  (Oct)",
         "importance": 1,
-        "actual": null,
-        "forecast": null,
+        "actual": "3.6%",
+        "forecast": "3.9%",
         "previous": "4.4%",
         "is_next_release": false
       },
@@ -3969,8 +4217,8 @@
         "flag": "🇬🇧",
         "name": "Manufacturing Production (MoM)  (Oct)",
         "importance": 2,
-        "actual": null,
-        "forecast": "-0.1%",
+        "actual": "-0.4%",
+        "forecast": "0.0%",
         "previous": "0.7%",
         "is_next_release": false
       },
@@ -3981,8 +4229,8 @@
         "flag": "🇬🇧",
         "name": "Monthly GDP 3M/3M Change  (Oct)",
         "importance": 2,
-        "actual": null,
-        "forecast": "0.1%",
+        "actual": "0.6%",
+        "forecast": "0.6%",
         "previous": "0.7%",
         "is_next_release": false
       },
@@ -3993,7 +4241,7 @@
         "flag": "🇬🇧",
         "name": "Trade Balance  (Oct)",
         "importance": 2,
-        "actual": null,
+        "actual": "-22.37B",
         "forecast": "-21.00B",
         "previous": "-22.29B",
         "is_next_release": false
@@ -4005,7 +4253,7 @@
         "flag": "🇬🇧",
         "name": "Trade Balance Non-EU  (Oct)",
         "importance": 2,
-        "actual": null,
+        "actual": "-9.77B",
         "forecast": null,
         "previous": "-8.99B",
         "is_next_release": false
@@ -4029,7 +4277,7 @@
         "flag": "🇬🇧",
         "name": "Inflation Expectations",
         "importance": 1,
-        "actual": null,
+        "actual": "3.5%",
         "forecast": null,
         "previous": "3.2%",
         "is_next_release": false
@@ -4224,7 +4472,7 @@
         "name": "3-Month Bill Auction",
         "importance": 1,
         "actual": null,
-        "forecast": null,
+        "forecast": "4.211%",
         "previous": "4.255%",
         "is_next_release": false
       },
@@ -4250,6 +4498,18 @@
         "actual": null,
         "forecast": null,
         "previous": "-0.2%",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/15 07:30:00",
+        "time_kst": "07:30",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "RBA Assist Gov Kent Speaks",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": null,
         "is_next_release": false
       },
       {
@@ -4322,6 +4582,30 @@
         "actual": null,
         "forecast": null,
         "previous": "4.6%",
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/15 21:00:00",
+        "time_kst": "21:00",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "FOMC Member Bowman Speaks",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": null,
+        "is_next_release": false
+      },
+      {
+        "event_id": "2026/12/15 22:15:00",
+        "time_kst": "22:15",
+        "country": "US",
+        "flag": "🇺🇸",
+        "name": "ADP Employment Change Weekly",
+        "importance": 2,
+        "actual": null,
+        "forecast": null,
+        "previous": "9.00K",
         "is_next_release": false
       },
       {
