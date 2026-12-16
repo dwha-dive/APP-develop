@@ -1,7 +1,7 @@
 {
   "updated_at": {
-    "kr_session": "2026-12-16T00:20:32+09:00",
-    "us_session": "2026-12-16T00:20:32+09:00"
+    "kr_session": "2026-12-16T18:28:30+09:00",
+    "us_session": "2026-12-16T18:28:30+09:00"
   },
   "market_status": {
     "us": "afterhours",
@@ -9,28 +9,28 @@
   },
   "header_tickers": {
     "sp500": {
-      "value": 6964.19,
-      "change_pct": -0.29
+      "value": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 23337.32,
-      "change_pct": 0.12
+      "value": NaN,
+      "change_pct": NaN
     },
     "usd_krw": {
-      "value": 1340.25,
-      "change_pct": 1.28
+      "value": 1358.78,
+      "change_pct": 2.69
     },
     "bitcoin": {
-      "value": 44851.58,
-      "change_pct": -1.85
+      "value": 43649.84,
+      "change_pct": -1.32
     },
     "kospi": {
-      "value": NaN,
-      "change_pct": NaN
+      "value": 5039.69,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": NaN,
-      "change_pct": NaN
+      "value": 732.52,
+      "change_pct": 0.0
     }
   },
   "temperature": {
@@ -347,241 +347,241 @@
         "ticker": "AAPL",
         "name": "Apple",
         "sector": "기술",
-        "price": 330.02,
-        "change_pct": -0.8,
-        "market_cap": 4795910543984
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 4761905397760
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft",
         "sector": "기술",
-        "price": 431.53,
-        "change_pct": 0.78,
-        "market_cap": 3204848502730
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 3135933435418
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA",
         "sector": "기술",
-        "price": 121.26,
-        "change_pct": -1.91,
-        "market_cap": 2910242431640
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 2861280000000
       },
       {
         "ticker": "AMZN",
         "name": "Amazon",
         "sector": "경기소비재",
-        "price": 255.37,
-        "change_pct": 0.83,
-        "market_cap": 2761783694334
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 2712692006826
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
         "sector": "통신서비스",
-        "price": 267.13,
-        "change_pct": 0.2,
-        "market_cap": 3284895420043
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 3228035580000
       },
       {
         "ticker": "META",
         "name": "Meta",
         "sector": "통신서비스",
-        "price": 669.68,
-        "change_pct": 1.6,
-        "market_cap": 1711876417274
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 1681290996923
       },
       {
         "ticker": "TSLA",
         "name": "Tesla",
         "sector": "경기소비재",
-        "price": 372.99,
-        "change_pct": 2.87,
-        "market_cap": 1473983413937
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 1447420904666
       },
       {
         "ticker": "JPM",
         "name": "JPMorgan",
         "sector": "금융",
-        "price": 291.09,
-        "change_pct": -1.02,
-        "market_cap": 773021605377
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 771215557508
       },
       {
         "ticker": "V",
         "name": "Visa",
         "sector": "금융",
-        "price": 424.6,
-        "change_pct": -0.96,
-        "market_cap": 791572117702
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 777524621015
       },
       {
         "ticker": "UNH",
         "name": "UnitedHealth",
         "sector": "헬스케어",
-        "price": 340.43,
-        "change_pct": 0.18,
-        "market_cap": 305032970900
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 302640597091
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom",
         "sector": "기술",
-        "price": 352.62,
-        "change_pct": 1.29,
-        "market_cap": 1683301231145
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 1670531771256
       },
       {
         "ticker": "XOM",
         "name": "ExxonMobil",
         "sector": "에너지",
-        "price": 149.51,
-        "change_pct": -1.14,
-        "market_cap": 609884525194
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 598136386963
       },
       {
         "ticker": "LLY",
         "name": "Eli Lilly",
         "sector": "헬스케어",
-        "price": 1360.54,
-        "change_pct": -0.21,
-        "market_cap": 1211889821196
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 1200261114371
       },
       {
         "ticker": "MA",
         "name": "Mastercard",
         "sector": "금융",
-        "price": 650.46,
-        "change_pct": -0.94,
-        "market_cap": 566665234254
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 557448171826
       },
       {
         "ticker": "HD",
         "name": "Home Depot",
         "sector": "경기소비재",
-        "price": 336.24,
-        "change_pct": -1.0,
-        "market_cap": 335517829786
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 329630511273
       },
       {
         "ticker": "COST",
         "name": "Costco",
         "sector": "필수소비재",
-        "price": 1029.21,
-        "change_pct": -0.71,
-        "market_cap": 456764409874
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 449042289810
       },
       {
         "ticker": "NFLX",
         "name": "Netflix",
         "sector": "통신서비스",
-        "price": 58.16,
-        "change_pct": -2.1,
-        "market_cap": 238823913891
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 240507508138
       },
       {
         "ticker": "AMD",
         "name": "AMD",
         "sector": "기술",
-        "price": 409.89,
-        "change_pct": 0.34,
-        "market_cap": 678427935089
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 688159714597
       },
       {
         "ticker": "ORCL",
         "name": "Oracle",
         "sector": "기술",
-        "price": 107.64,
-        "change_pct": 9.17,
-        "market_cap": 335652459649
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 337710135542
       },
       {
         "ticker": "ADBE",
         "name": "Adobe",
         "sector": "기술",
-        "price": 200.56,
-        "change_pct": -2.13,
-        "market_cap": 78057951049
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 77108304000
       },
       {
         "ticker": "CRM",
         "name": "Salesforce",
         "sector": "기술",
-        "price": 162.96,
-        "change_pct": -0.94,
-        "market_cap": 129716165344
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 128235600000
       },
       {
         "ticker": "ACN",
         "name": "Accenture",
         "sector": "기술",
-        "price": 228.89,
-        "change_pct": -2.16,
-        "market_cap": 135213900292
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 134558182055
       },
       {
         "ticker": "MCD",
         "name": "McDonald's",
         "sector": "경기소비재",
-        "price": 284.77,
-        "change_pct": -0.96,
-        "market_cap": 200986313794
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 199532404976
       },
       {
         "ticker": "NKE",
         "name": "Nike",
         "sector": "경기소비재",
-        "price": 34.25,
-        "change_pct": -0.78,
-        "market_cap": 50871827393
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 50203438420
       },
       {
         "ticker": "TMO",
         "name": "Thermo Fisher",
         "sector": "헬스케어",
-        "price": 665.62,
-        "change_pct": -1.01,
-        "market_cap": 246622770249
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 245529750247
       },
       {
         "ticker": "ABT",
         "name": "Abbott",
         "sector": "헬스케어",
-        "price": 103.05,
-        "change_pct": -0.6,
-        "market_cap": 178476587268
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 179169358623
       },
       {
         "ticker": "DHR",
         "name": "Danaher",
         "sector": "헬스케어",
-        "price": 222.12,
-        "change_pct": -0.66,
-        "market_cap": 156271782281
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 156134593772
       },
       {
         "ticker": "NEE",
         "name": "NextEra",
         "sector": "유틸리티",
-        "price": 80.09,
-        "change_pct": -0.24,
-        "market_cap": 167973233783
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 166106639080
       },
       {
         "ticker": "AMAT",
         "name": "Applied Materials",
         "sector": "기술",
-        "price": 293.12,
-        "change_pct": -1.4,
-        "market_cap": 230722829768
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 228369322174
       },
       {
         "ticker": "PANW",
         "name": "Palo Alto",
         "sector": "기술",
-        "price": 437.8,
-        "change_pct": 1.78,
-        "market_cap": 359433789978
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 360944440000
       }
     ],
     "nasdaq100": [
@@ -589,161 +589,161 @@
         "ticker": "AAPL",
         "name": "Apple",
         "sector": "기술",
-        "price": 330.02,
-        "change_pct": -0.8,
-        "market_cap": 4795910543984
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 4761905397760
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft",
         "sector": "기술",
-        "price": 431.53,
-        "change_pct": 0.78,
-        "market_cap": 3204848502730
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 3135933435418
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA",
         "sector": "기술",
-        "price": 121.26,
-        "change_pct": -1.91,
-        "market_cap": 2910242431640
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 2861280000000
       },
       {
         "ticker": "AMZN",
         "name": "Amazon",
         "sector": "경기소비재",
-        "price": 255.37,
-        "change_pct": 0.83,
-        "market_cap": 2761783694334
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 2712692006826
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
         "sector": "통신서비스",
-        "price": 267.13,
-        "change_pct": 0.2,
-        "market_cap": 3284895420043
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 3228035580000
       },
       {
         "ticker": "META",
         "name": "Meta",
         "sector": "통신서비스",
-        "price": 669.68,
-        "change_pct": 1.6,
-        "market_cap": 1711876417274
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 1681290996923
       },
       {
         "ticker": "TSLA",
         "name": "Tesla",
         "sector": "경기소비재",
-        "price": 372.99,
-        "change_pct": 2.87,
-        "market_cap": 1473983413937
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 1447420904666
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom",
         "sector": "기술",
-        "price": 352.62,
-        "change_pct": 1.29,
-        "market_cap": 1683301231145
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 1670531771256
       },
       {
         "ticker": "NFLX",
         "name": "Netflix",
         "sector": "통신서비스",
-        "price": 58.16,
-        "change_pct": -2.1,
-        "market_cap": 238823913891
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 240507508138
       },
       {
         "ticker": "AMD",
         "name": "AMD",
         "sector": "기술",
-        "price": 409.89,
-        "change_pct": 0.34,
-        "market_cap": 678427935089
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 688159714597
       },
       {
         "ticker": "ADBE",
         "name": "Adobe",
         "sector": "기술",
-        "price": 200.56,
-        "change_pct": -2.13,
-        "market_cap": 78057951049
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 77108304000
       },
       {
         "ticker": "QCOM",
         "name": "Qualcomm",
         "sector": "기술",
-        "price": 148.59,
-        "change_pct": 0.16,
-        "market_cap": 158991296081
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 156198600000
       },
       {
         "ticker": "INTU",
         "name": "Intuit",
         "sector": "기술",
-        "price": 272.08,
-        "change_pct": -1.44,
-        "market_cap": 71683428794
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 71927134734
       },
       {
         "ticker": "CSCO",
         "name": "Cisco",
         "sector": "기술",
-        "price": 117.86,
-        "change_pct": -0.97,
-        "market_cap": 464637243959
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 466943562912
       },
       {
         "ticker": "PANW",
         "name": "Palo Alto",
         "sector": "기술",
-        "price": 437.8,
-        "change_pct": 1.78,
-        "market_cap": 359433789978
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 360944440000
       },
       {
         "ticker": "REGN",
         "name": "Regeneron",
         "sector": "헬스케어",
-        "price": 1026.66,
-        "change_pct": -0.76,
-        "market_cap": 106205264712
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 104529923605
       },
       {
         "ticker": "GILD",
         "name": "Gilead",
         "sector": "헬스케어",
-        "price": 156.89,
-        "change_pct": -1.71,
-        "market_cap": 194596724393
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 191545492160
       },
       {
         "ticker": "VRTX",
         "name": "Vertex",
         "sector": "헬스케어",
-        "price": 527.35,
-        "change_pct": -0.41,
-        "market_cap": 133703086194
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 131801559828
       },
       {
         "ticker": "ISRG",
         "name": "Intuitive Surgical",
         "sector": "헬스케어",
-        "price": 408.89,
-        "change_pct": -0.36,
-        "market_cap": 141739154930
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 139277979455
       },
       {
         "ticker": "MDLZ",
         "name": "Mondelez",
         "sector": "필수소비재",
-        "price": 62.81,
-        "change_pct": -0.26,
-        "market_cap": 79513636038
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 80152886158
       }
     ],
     "dow30": [
@@ -751,161 +751,161 @@
         "ticker": "AAPL",
         "name": "Apple",
         "sector": "기술",
-        "price": 330.27,
-        "change_pct": -0.72,
-        "market_cap": 4799543589484
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 4761905397760
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft",
         "sector": "기술",
-        "price": 431.32,
-        "change_pct": 0.73,
-        "market_cap": 3203066288559
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 3135933435418
       },
       {
         "ticker": "JPM",
         "name": "JPMorgan",
         "sector": "금융",
-        "price": 291.01,
-        "change_pct": -1.05,
-        "market_cap": 772795658133
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 771215557508
       },
       {
         "ticker": "V",
         "name": "Visa",
         "sector": "금융",
-        "price": 424.6,
-        "change_pct": -0.96,
-        "market_cap": 791572117702
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 777524621015
       },
       {
         "ticker": "HD",
         "name": "Home Depot",
         "sector": "경기소비재",
-        "price": 336.24,
-        "change_pct": -1.0,
-        "market_cap": 335517829786
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 329630511273
       },
       {
         "ticker": "GS",
         "name": "Goldman Sachs",
         "sector": "금융",
-        "price": 774.17,
-        "change_pct": -0.53,
-        "market_cap": 223297396191
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 223179142942
       },
       {
         "ticker": "CAT",
         "name": "Caterpillar",
         "sector": "산업재",
-        "price": 536.24,
-        "change_pct": 0.76,
-        "market_cap": 245380295397
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 241838520959
       },
       {
         "ticker": "BA",
         "name": "Boeing",
         "sector": "산업재",
-        "price": 151.67,
-        "change_pct": 0.33,
-        "market_cap": 120190880948
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 119002207489
       },
       {
         "ticker": "MCD",
         "name": "McDonald's",
         "sector": "경기소비재",
-        "price": 284.77,
-        "change_pct": -0.96,
-        "market_cap": 200986313794
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 199532404976
       },
       {
         "ticker": "WMT",
         "name": "Walmart",
         "sector": "필수소비재",
-        "price": 122.37,
-        "change_pct": -0.19,
-        "market_cap": 968983183166
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 953067036923
       },
       {
         "ticker": "UNH",
         "name": "UnitedHealth",
         "sector": "헬스케어",
-        "price": 340.14,
-        "change_pct": 0.09,
-        "market_cap": 304773144030
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 302640597091
       },
       {
         "ticker": "JNJ",
         "name": "J&J",
         "sector": "헬스케어",
-        "price": 256.73,
-        "change_pct": -1.08,
-        "market_cap": 618028791037
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 615477015708
       },
       {
         "ticker": "PG",
         "name": "P&G",
         "sector": "필수소비재",
-        "price": 172.38,
-        "change_pct": -0.2,
-        "market_cap": 399539469507
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 398287855293
       },
       {
         "ticker": "CVX",
         "name": "Chevron",
         "sector": "에너지",
-        "price": 195.02,
-        "change_pct": -0.94,
-        "market_cap": 380543238202
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 373508980574
       },
       {
         "ticker": "AMGN",
         "name": "Amgen",
         "sector": "헬스케어",
-        "price": 470.98,
-        "change_pct": -0.81,
-        "market_cap": 254758499502
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 251026204279
       },
       {
         "ticker": "MMM",
         "name": "3M",
         "sector": "산업재",
-        "price": 179.57,
-        "change_pct": -1.07,
-        "market_cap": 92789133387
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 92107046565
       },
       {
         "ticker": "DIS",
         "name": "Disney",
         "sector": "경기소비재",
-        "price": 132.09,
-        "change_pct": -0.09,
-        "market_cap": 225613632591
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 221565608532
       },
       {
         "ticker": "IBM",
         "name": "IBM",
         "sector": "기술",
-        "price": 265.14,
-        "change_pct": -2.07,
-        "market_cap": 250584613863
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 251061890640
       },
       {
         "ticker": "HON",
         "name": "Honeywell",
         "sector": "산업재",
-        "price": 221.92,
-        "change_pct": -1.0,
-        "market_cap": 70428201733
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 68955658791
       },
       {
         "ticker": "VZ",
         "name": "Verizon",
         "sector": "통신서비스",
-        "price": 48.15,
-        "change_pct": -0.81,
-        "market_cap": 199541688783
+        "price": NaN,
+        "change_pct": NaN,
+        "market_cap": 198111800460
       }
     ],
     "kospi200": [
@@ -913,8 +913,8 @@
         "ticker": "005930",
         "name": "삼성전자",
         "sector": "IT",
-        "price": 172000,
-        "change_pct": -1.83,
+        "price": 174700,
+        "change_pct": 1.57,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -922,8 +922,8 @@
         "ticker": "000660",
         "name": "SK하이닉스",
         "sector": "IT",
-        "price": 1150000,
-        "change_pct": -3.12,
+        "price": 1183000,
+        "change_pct": 2.87,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -931,8 +931,8 @@
         "ticker": "035420",
         "name": "NAVER",
         "sector": "IT",
-        "price": 155700,
-        "change_pct": -2.2,
+        "price": 148800,
+        "change_pct": -4.43,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -940,8 +940,8 @@
         "ticker": "005380",
         "name": "현대차",
         "sector": "경기소비재",
-        "price": 268500,
-        "change_pct": -0.92,
+        "price": 265500,
+        "change_pct": -1.12,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -949,8 +949,8 @@
         "ticker": "207940",
         "name": "삼성바이오로직스",
         "sector": "헬스케어",
-        "price": 1425000,
-        "change_pct": -5.82,
+        "price": 1399000,
+        "change_pct": -1.82,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -958,8 +958,8 @@
         "ticker": "068270",
         "name": "셀트리온",
         "sector": "헬스케어",
-        "price": 214500,
-        "change_pct": -5.3,
+        "price": 212500,
+        "change_pct": -0.93,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -967,8 +967,8 @@
         "ticker": "006400",
         "name": "삼성SDI",
         "sector": "에너지",
-        "price": 475500,
-        "change_pct": -1.55,
+        "price": 485000,
+        "change_pct": 2.0,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -976,8 +976,8 @@
         "ticker": "051910",
         "name": "LG화학",
         "sector": "소재",
-        "price": 255500,
-        "change_pct": -1.73,
+        "price": 268000,
+        "change_pct": 4.89,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -985,8 +985,8 @@
         "ticker": "003550",
         "name": "LG",
         "sector": "산업재",
-        "price": 101300,
-        "change_pct": -2.6,
+        "price": 99500,
+        "change_pct": -1.78,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -994,8 +994,8 @@
         "ticker": "035720",
         "name": "카카오",
         "sector": "IT",
-        "price": 31650,
-        "change_pct": -0.78,
+        "price": 29750,
+        "change_pct": -6.0,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1003,8 +1003,8 @@
         "ticker": "055550",
         "name": "신한지주",
         "sector": "금융",
-        "price": 80400,
-        "change_pct": -6.51,
+        "price": 80900,
+        "change_pct": 0.62,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1012,8 +1012,8 @@
         "ticker": "105560",
         "name": "KB금융",
         "sector": "금융",
-        "price": 134300,
-        "change_pct": -6.93,
+        "price": 135700,
+        "change_pct": 1.04,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1021,8 +1021,8 @@
         "ticker": "000270",
         "name": "기아",
         "sector": "경기소비재",
-        "price": 98400,
-        "change_pct": -0.61,
+        "price": 96400,
+        "change_pct": -2.03,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1030,8 +1030,8 @@
         "ticker": "096770",
         "name": "SK이노베이션",
         "sector": "에너지",
-        "price": 92000,
-        "change_pct": -2.44,
+        "price": 90700,
+        "change_pct": -1.41,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1039,8 +1039,8 @@
         "ticker": "018260",
         "name": "삼성에스디에스",
         "sector": "IT",
-        "price": 286500,
-        "change_pct": 4.37,
+        "price": 272000,
+        "change_pct": -5.06,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1048,8 +1048,8 @@
         "ticker": "066570",
         "name": "LG전자",
         "sector": "기타",
-        "price": 152000,
-        "change_pct": 0.73,
+        "price": 151200,
+        "change_pct": -0.53,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1057,8 +1057,8 @@
         "ticker": "028260",
         "name": "삼성물산",
         "sector": "기타",
-        "price": 283500,
-        "change_pct": -3.41,
+        "price": 284000,
+        "change_pct": 0.18,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1066,8 +1066,8 @@
         "ticker": "011200",
         "name": "HMM",
         "sector": "기타",
-        "price": 22150,
-        "change_pct": -4.53,
+        "price": 22600,
+        "change_pct": 2.03,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1075,8 +1075,8 @@
         "ticker": "034730",
         "name": "SK",
         "sector": "기타",
-        "price": 555000,
-        "change_pct": -3.81,
+        "price": 553000,
+        "change_pct": -0.36,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1084,8 +1084,8 @@
         "ticker": "032830",
         "name": "삼성생명",
         "sector": "기타",
-        "price": 243500,
-        "change_pct": -5.44,
+        "price": 248000,
+        "change_pct": 1.85,
         "market_cap": 0,
         "pe_ratio": null
       }
@@ -1095,8 +1095,8 @@
         "ticker": "086900",
         "name": "메디톡스",
         "sector": "기타",
-        "price": 79700,
-        "change_pct": -1.97,
+        "price": 76000,
+        "change_pct": -4.64,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1104,8 +1104,8 @@
         "ticker": "263750",
         "name": "펄어비스",
         "sector": "기타",
-        "price": 34550,
-        "change_pct": -1.29,
+        "price": 33400,
+        "change_pct": -3.33,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1113,8 +1113,8 @@
         "ticker": "196170",
         "name": "알테오젠",
         "sector": "기타",
-        "price": 178700,
-        "change_pct": -2.67,
+        "price": 177500,
+        "change_pct": -0.67,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1122,8 +1122,8 @@
         "ticker": "145020",
         "name": "휴젤",
         "sector": "기타",
-        "price": 208000,
-        "change_pct": -3.7,
+        "price": 207500,
+        "change_pct": -0.24,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1131,8 +1131,8 @@
         "ticker": "293490",
         "name": "카카오게임즈",
         "sector": "기타",
-        "price": 12950,
-        "change_pct": -0.38,
+        "price": 10720,
+        "change_pct": -17.22,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1140,8 +1140,8 @@
         "ticker": "357780",
         "name": "솔브레인",
         "sector": "기타",
-        "price": 236000,
-        "change_pct": 1.29,
+        "price": 238500,
+        "change_pct": 1.06,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1149,8 +1149,8 @@
         "ticker": "112040",
         "name": "위메이드",
         "sector": "기타",
-        "price": 16820,
-        "change_pct": 6.19,
+        "price": 15620,
+        "change_pct": -7.13,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1158,8 +1158,8 @@
         "ticker": "041510",
         "name": "에스엠",
         "sector": "기타",
-        "price": 94200,
-        "change_pct": 0.32,
+        "price": 89000,
+        "change_pct": -5.52,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1167,8 +1167,8 @@
         "ticker": "039030",
         "name": "이오테크닉스",
         "sector": "기타",
-        "price": 288500,
-        "change_pct": 2.12,
+        "price": 298000,
+        "change_pct": 3.29,
         "market_cap": 0,
         "pe_ratio": null
       }
@@ -1216,23 +1216,23 @@
       "name": "경기소비재",
       "emoji": "🛍️",
       "etf": "XLY",
-      "change_pct": 0.08,
+      "change_pct": NaN,
       "stocks": [
         {
           "ticker": "AMZN",
-          "change_pct": 0.73
+          "change_pct": NaN
         },
         {
           "ticker": "TSLA",
-          "change_pct": 2.69
+          "change_pct": NaN
         },
         {
           "ticker": "MCD",
-          "change_pct": -0.96
+          "change_pct": NaN
         },
         {
           "ticker": "NKE",
-          "change_pct": -0.87
+          "change_pct": NaN
         }
       ]
     },
@@ -1240,19 +1240,19 @@
       "name": "유틸리티",
       "emoji": "⚡",
       "etf": "XLU",
-      "change_pct": 0.26,
+      "change_pct": NaN,
       "stocks": [
         {
           "ticker": "NEE",
-          "change_pct": -0.24
+          "change_pct": NaN
         },
         {
           "ticker": "DUK",
-          "change_pct": -0.1
+          "change_pct": NaN
         },
         {
           "ticker": "SO",
-          "change_pct": -0.25
+          "change_pct": NaN
         }
       ]
     },
@@ -1260,23 +1260,23 @@
       "name": "산업재",
       "emoji": "🏭",
       "etf": "XLI",
-      "change_pct": -0.39,
+      "change_pct": NaN,
       "stocks": [
         {
           "ticker": "HON",
-          "change_pct": -1.0
+          "change_pct": NaN
         },
         {
           "ticker": "UPS",
-          "change_pct": -0.41
+          "change_pct": NaN
         },
         {
           "ticker": "RTX",
-          "change_pct": -0.14
+          "change_pct": NaN
         },
         {
           "ticker": "CAT",
-          "change_pct": 0.76
+          "change_pct": NaN
         }
       ]
     },
@@ -1284,23 +1284,23 @@
       "name": "통신서비스",
       "emoji": "📡",
       "etf": "XLC",
-      "change_pct": 0.17,
+      "change_pct": NaN,
       "stocks": [
         {
           "ticker": "GOOGL",
-          "change_pct": 0.1
+          "change_pct": NaN
         },
         {
           "ticker": "META",
-          "change_pct": 1.52
+          "change_pct": NaN
         },
         {
           "ticker": "NFLX",
-          "change_pct": -2.15
+          "change_pct": NaN
         },
         {
           "ticker": "VZ",
-          "change_pct": -0.81
+          "change_pct": NaN
         }
       ]
     },
@@ -1308,23 +1308,23 @@
       "name": "헬스케어",
       "emoji": "💊",
       "etf": "XLV",
-      "change_pct": -0.7,
+      "change_pct": NaN,
       "stocks": [
         {
           "ticker": "UNH",
-          "change_pct": 0.08
+          "change_pct": NaN
         },
         {
           "ticker": "LLY",
-          "change_pct": -0.21
+          "change_pct": NaN
         },
         {
           "ticker": "ABBV",
-          "change_pct": -0.87
+          "change_pct": NaN
         },
         {
           "ticker": "TMO",
-          "change_pct": -0.95
+          "change_pct": NaN
         }
       ]
     },
@@ -1332,23 +1332,23 @@
       "name": "금융",
       "emoji": "💰",
       "etf": "XLF",
-      "change_pct": -0.83,
+      "change_pct": NaN,
       "stocks": [
         {
           "ticker": "JPM",
-          "change_pct": -1.05
+          "change_pct": NaN
         },
         {
           "ticker": "BAC",
-          "change_pct": -0.42
+          "change_pct": NaN
         },
         {
           "ticker": "GS",
-          "change_pct": -0.53
+          "change_pct": NaN
         },
         {
           "ticker": "V",
-          "change_pct": -0.98
+          "change_pct": NaN
         }
       ]
     },
@@ -1356,23 +1356,23 @@
       "name": "기술",
       "emoji": "🔧",
       "etf": "XLK",
-      "change_pct": 0.16,
+      "change_pct": NaN,
       "stocks": [
         {
           "ticker": "AAPL",
-          "change_pct": -0.72
+          "change_pct": NaN
         },
         {
           "ticker": "MSFT",
-          "change_pct": 0.73
+          "change_pct": NaN
         },
         {
           "ticker": "NVDA",
-          "change_pct": -1.91
+          "change_pct": NaN
         },
         {
           "ticker": "AVGO",
-          "change_pct": 1.14
+          "change_pct": NaN
         }
       ]
     },
@@ -1380,23 +1380,23 @@
       "name": "필수소비재",
       "emoji": "🧴",
       "etf": "XLP",
-      "change_pct": -0.25,
+      "change_pct": NaN,
       "stocks": [
         {
           "ticker": "PG",
-          "change_pct": -0.2
+          "change_pct": NaN
         },
         {
           "ticker": "KO",
-          "change_pct": 0.24
+          "change_pct": NaN
         },
         {
           "ticker": "WMT",
-          "change_pct": -0.22
+          "change_pct": NaN
         },
         {
           "ticker": "COST",
-          "change_pct": -0.73
+          "change_pct": NaN
         }
       ]
     },
@@ -1404,19 +1404,19 @@
       "name": "에너지",
       "emoji": "🛢️",
       "etf": "XLE",
-      "change_pct": -0.65,
+      "change_pct": NaN,
       "stocks": [
         {
           "ticker": "XOM",
-          "change_pct": -1.2
+          "change_pct": NaN
         },
         {
           "ticker": "CVX",
-          "change_pct": -0.93
+          "change_pct": NaN
         },
         {
           "ticker": "COP",
-          "change_pct": -0.19
+          "change_pct": NaN
         }
       ]
     },
@@ -1424,19 +1424,19 @@
       "name": "소재",
       "emoji": "⚗️",
       "etf": "XLB",
-      "change_pct": -0.54,
+      "change_pct": NaN,
       "stocks": [
         {
           "ticker": "LIN",
-          "change_pct": -0.44
+          "change_pct": NaN
         },
         {
           "ticker": "APD",
-          "change_pct": -0.67
+          "change_pct": NaN
         },
         {
           "ticker": "ECL",
-          "change_pct": -0.84
+          "change_pct": NaN
         }
       ]
     },
@@ -1444,19 +1444,19 @@
       "name": "부동산",
       "emoji": "🏢",
       "etf": "XLRE",
-      "change_pct": 0.69,
+      "change_pct": NaN,
       "stocks": [
         {
           "ticker": "AMT",
-          "change_pct": 0.37
+          "change_pct": NaN
         },
         {
           "ticker": "PLD",
-          "change_pct": 1.92
+          "change_pct": NaN
         },
         {
           "ticker": "EQIX",
-          "change_pct": 2.93
+          "change_pct": NaN
         }
       ]
     }
@@ -1544,7 +1544,7 @@
           "weekday": "목",
           "timing": "AMC",
           "time_str": "미정",
-          "market_cap": 135196180480,
+          "market_cap": 134558179328,
           "market_cap_tier": "large",
           "eps_estimate": null,
           "eps_actual": null,
