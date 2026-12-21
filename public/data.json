@@ -1,7 +1,7 @@
 {
   "updated_at": {
-    "kr_session": "2026-12-20T08:49:02+09:00",
-    "us_session": "2026-12-20T08:49:02+09:00"
+    "kr_session": "2026-12-21T09:20:08+09:00",
+    "us_session": "2026-12-21T09:20:08+09:00"
   },
   "market_status": {
     "us": "afterhours",
@@ -17,20 +17,20 @@
       "change_pct": 1.92
     },
     "usd_krw": {
-      "value": 1347.0,
-      "change_pct": 0.61
+      "value": 1342.38,
+      "change_pct": 0.27
     },
     "bitcoin": {
-      "value": 47055.51,
-      "change_pct": 2.96
+      "value": 46270.85,
+      "change_pct": 0.0
     },
     "kospi": {
       "value": 5150.48,
-      "change_pct": -0.06
+      "change_pct": 0.0
     },
     "kosdaq": {
       "value": 746.92,
-      "change_pct": 0.47
+      "change_pct": 0.0
     }
   },
   "temperature": {
@@ -913,8 +913,8 @@
         "ticker": "005930",
         "name": "삼성전자",
         "sector": "IT",
-        "price": 177800,
-        "change_pct": -1.66,
+        "price": 179400,
+        "change_pct": 0.9,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -922,8 +922,8 @@
         "ticker": "000660",
         "name": "SK하이닉스",
         "sector": "IT",
-        "price": 1224000,
-        "change_pct": -1.69,
+        "price": 1230000,
+        "change_pct": 0.49,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -931,8 +931,8 @@
         "ticker": "035420",
         "name": "NAVER",
         "sector": "IT",
-        "price": 150700,
-        "change_pct": 0.8,
+        "price": 155100,
+        "change_pct": 2.92,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -940,8 +940,8 @@
         "ticker": "005380",
         "name": "현대차",
         "sector": "경기소비재",
-        "price": 274500,
-        "change_pct": 3.0,
+        "price": 288000,
+        "change_pct": 4.92,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -949,8 +949,8 @@
         "ticker": "207940",
         "name": "삼성바이오로직스",
         "sector": "헬스케어",
-        "price": 1381000,
-        "change_pct": -1.64,
+        "price": 1372000,
+        "change_pct": -0.65,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -958,8 +958,8 @@
         "ticker": "068270",
         "name": "셀트리온",
         "sector": "헬스케어",
-        "price": 211000,
-        "change_pct": -1.17,
+        "price": 210000,
+        "change_pct": -0.47,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -967,8 +967,8 @@
         "ticker": "006400",
         "name": "삼성SDI",
         "sector": "에너지",
-        "price": 470500,
-        "change_pct": -2.28,
+        "price": 470000,
+        "change_pct": -0.11,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -976,8 +976,8 @@
         "ticker": "051910",
         "name": "LG화학",
         "sector": "소재",
-        "price": 269000,
-        "change_pct": 0.37,
+        "price": 269500,
+        "change_pct": 0.19,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -985,8 +985,8 @@
         "ticker": "003550",
         "name": "LG",
         "sector": "산업재",
-        "price": 102100,
-        "change_pct": -0.78,
+        "price": 106800,
+        "change_pct": 4.6,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -994,8 +994,8 @@
         "ticker": "035720",
         "name": "카카오",
         "sector": "IT",
-        "price": 29450,
-        "change_pct": 1.2,
+        "price": 30000,
+        "change_pct": 1.87,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1003,8 +1003,8 @@
         "ticker": "055550",
         "name": "신한지주",
         "sector": "금융",
-        "price": 83100,
-        "change_pct": 0.97,
+        "price": 83500,
+        "change_pct": 0.48,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1012,8 +1012,8 @@
         "ticker": "105560",
         "name": "KB금융",
         "sector": "금융",
-        "price": 138200,
-        "change_pct": 0.29,
+        "price": 138900,
+        "change_pct": 0.51,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1021,8 +1021,8 @@
         "ticker": "000270",
         "name": "기아",
         "sector": "경기소비재",
-        "price": 96600,
-        "change_pct": 1.05,
+        "price": 100200,
+        "change_pct": 3.73,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1030,8 +1030,8 @@
         "ticker": "096770",
         "name": "SK이노베이션",
         "sector": "에너지",
-        "price": 92600,
-        "change_pct": 0.54,
+        "price": 92000,
+        "change_pct": -0.65,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1039,8 +1039,8 @@
         "ticker": "018260",
         "name": "삼성에스디에스",
         "sector": "IT",
-        "price": 286000,
-        "change_pct": -2.56,
+        "price": 305000,
+        "change_pct": 6.64,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1048,8 +1048,8 @@
         "ticker": "066570",
         "name": "LG전자",
         "sector": "기타",
-        "price": 162000,
-        "change_pct": -0.06,
+        "price": 176600,
+        "change_pct": 9.01,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1057,8 +1057,8 @@
         "ticker": "028260",
         "name": "삼성물산",
         "sector": "기타",
-        "price": 296500,
-        "change_pct": 0.51,
+        "price": 305500,
+        "change_pct": 3.04,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1066,8 +1066,8 @@
         "ticker": "011200",
         "name": "HMM",
         "sector": "기타",
-        "price": 22700,
-        "change_pct": -1.3,
+        "price": 23350,
+        "change_pct": 2.86,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1075,8 +1075,8 @@
         "ticker": "034730",
         "name": "SK",
         "sector": "기타",
-        "price": 533000,
-        "change_pct": -6.16,
+        "price": 536000,
+        "change_pct": 0.56,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1084,8 +1084,8 @@
         "ticker": "032830",
         "name": "삼성생명",
         "sector": "기타",
-        "price": 265000,
-        "change_pct": 0.57,
+        "price": 275500,
+        "change_pct": 3.96,
         "market_cap": 0,
         "pe_ratio": null
       }
@@ -1095,8 +1095,8 @@
         "ticker": "086900",
         "name": "메디톡스",
         "sector": "기타",
-        "price": 81100,
-        "change_pct": 4.92,
+        "price": 79500,
+        "change_pct": -1.97,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1104,8 +1104,8 @@
         "ticker": "263750",
         "name": "펄어비스",
         "sector": "기타",
-        "price": 28800,
-        "change_pct": 1.05,
+        "price": 29150,
+        "change_pct": 1.22,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1113,8 +1113,8 @@
         "ticker": "196170",
         "name": "알테오젠",
         "sector": "기타",
-        "price": 183900,
-        "change_pct": 3.43,
+        "price": 184100,
+        "change_pct": 0.11,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1122,8 +1122,8 @@
         "ticker": "145020",
         "name": "휴젤",
         "sector": "기타",
-        "price": 203000,
-        "change_pct": 0.25,
+        "price": 201500,
+        "change_pct": -0.74,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1131,8 +1131,8 @@
         "ticker": "293490",
         "name": "카카오게임즈",
         "sector": "기타",
-        "price": 11210,
-        "change_pct": 2.47,
+        "price": 11480,
+        "change_pct": 2.41,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1140,8 +1140,8 @@
         "ticker": "357780",
         "name": "솔브레인",
         "sector": "기타",
-        "price": 240000,
-        "change_pct": -2.83,
+        "price": 241000,
+        "change_pct": 0.42,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1149,8 +1149,8 @@
         "ticker": "112040",
         "name": "위메이드",
         "sector": "기타",
-        "price": 16090,
-        "change_pct": 2.22,
+        "price": 16610,
+        "change_pct": 3.23,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1158,8 +1158,8 @@
         "ticker": "041510",
         "name": "에스엠",
         "sector": "기타",
-        "price": 86500,
-        "change_pct": -1.37,
+        "price": 86700,
+        "change_pct": 0.23,
         "market_cap": 0,
         "pe_ratio": null
       },
@@ -1167,8 +1167,8 @@
         "ticker": "039030",
         "name": "이오테크닉스",
         "sector": "기타",
-        "price": 312500,
-        "change_pct": -2.65,
+        "price": 314000,
+        "change_pct": 0.48,
         "market_cap": 0,
         "pe_ratio": null
       }
@@ -1526,22 +1526,22 @@
   "earnings": {
     "prev_week": {
       "range": {
-        "start": "2026-12-07",
-        "end": "2026-12-11"
-      },
-      "items": []
-    },
-    "curr_week": {
-      "range": {
         "start": "2026-12-14",
         "end": "2026-12-18"
       },
       "items": []
     },
-    "next_week": {
+    "curr_week": {
       "range": {
         "start": "2026-12-21",
         "end": "2026-12-25"
+      },
+      "items": []
+    },
+    "next_week": {
+      "range": {
+        "start": "2026-12-28",
+        "end": "2027-01-01"
       },
       "items": []
     }
@@ -1549,7 +1549,7 @@
   "economic_calendar": {
     "yesterday": [
       {
-        "event_id": "2026-12-20-placeholder",
+        "event_id": "2026-12-21-placeholder",
         "time_kst": "--:--",
         "country": "US",
         "flag": "🇺🇸",
@@ -1563,7 +1563,7 @@
     ],
     "today": [
       {
-        "event_id": "2026-12-20-placeholder",
+        "event_id": "2026-12-21-placeholder",
         "time_kst": "--:--",
         "country": "US",
         "flag": "🇺🇸",
